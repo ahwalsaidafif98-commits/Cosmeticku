@@ -1,0 +1,6 @@
+*.gradle-cache
+.gradle/
+build/
+run/
+.idea/
+*.iml

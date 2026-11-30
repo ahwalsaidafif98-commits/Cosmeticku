@@ -1,0 +1,9 @@
+[{
+  "modid": "audiora",
+  "name": "Audiora",
+  "description": "Sound controller with per-weapon / per-material combat sounds, ambience, HUD info and per-category volume.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "logoFile": "logo.png",
+  "authorList": ["Audiora"]
+}]

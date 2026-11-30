@@ -1,0 +1,1062 @@
+{
+  "birds_forest": {
+    "sounds": [
+      {
+        "name": "minecraft:ambience/birds/forest_1",
+        "stream": true
+      },
+      {
+        "name": "minecraft:ambience/birds/forest_2",
+        "stream": true
+      }
+    ]
+  },
+  "crickets_night": {
+    "sounds": [
+      {
+        "name": "minecraft:ambience/nature/crickets",
+        "stream": true
+      }
+    ]
+  },
+  "open_air_wind": {
+    "sounds": [
+      {
+        "name": "audiora:open_air_wind",
+        "stream": true
+      }
+    ]
+  },
+  "hotbar_pick": {
+    "sounds": [
+      "audiora:hotbar_pick"
+    ]
+  },
+  "hotbar_scroll": {
+    "sounds": [
+      "audiora:hotbar_scroll"
+    ]
+  },
+  "inv_close": {
+    "sounds": [
+      "audiora:inv_close"
+    ]
+  },
+  "inv_open": {
+    "sounds": [
+      "audiora:inv_open"
+    ]
+  },
+  "item_click": {
+    "sounds": [
+      "audiora:item_click"
+    ]
+  },
+  "item_drop": {
+    "sounds": [
+      "audiora:item_drop"
+    ]
+  },
+  "pickup_xp": {
+    "sounds": [
+      "audiora:pickup_xp"
+    ]
+  },
+  "pickup_item": {
+    "sounds": [
+      "audiora:pickup_item"
+    ]
+  },
+  "ui_click": {
+    "sounds": [
+      "audiora:ui_click"
+    ]
+  },
+  "ui_close": {
+    "sounds": [
+      "audiora:ui_close"
+    ]
+  },
+  "ui_hover": {
+    "sounds": [
+      "audiora:ui_hover"
+    ]
+  },
+  "ui_open": {
+    "sounds": [
+      "audiora:ui_open"
+    ]
+  },
+  "hit.club.crit": {
+    "sounds": [
+      "audiora:hit/club/crit/crit_01",
+      "audiora:hit/club/crit/crit_02",
+      "audiora:hit/club/crit/crit_03",
+      "audiora:hit/club/crit/crit_04"
+    ]
+  },
+  "hit.club.knockback": {
+    "sounds": [
+      "audiora:hit/club/knockback/hit_club_04",
+      "audiora:hit/club/knockback/hit_club_05",
+      "audiora:hit/club/knockback/hit_club_06"
+    ]
+  },
+  "hit.club.strong": {
+    "sounds": [
+      "audiora:hit/club/strong/hit_club_04",
+      "audiora:hit/club/strong/hit_club_05",
+      "audiora:hit/club/strong/hit_club_06"
+    ]
+  },
+  "hit.club.sweep": {
+    "sounds": [
+      "audiora:hit/club/sweep/hit_club_01",
+      "audiora:hit/club/sweep/hit_club_02",
+      "audiora:hit/club/sweep/hit_club_03"
+    ]
+  },
+  "hit.club.weak": {
+    "sounds": [
+      "audiora:hit/club/weak/hit_club_01",
+      "audiora:hit/club/weak/hit_club_02",
+      "audiora:hit/club/weak/hit_club_03"
+    ]
+  },
+  "hit.dagger.crit": {
+    "sounds": [
+      "audiora:hit/dagger/crit/crit_01",
+      "audiora:hit/dagger/crit/crit_02",
+      "audiora:hit/dagger/crit/crit_03",
+      "audiora:hit/dagger/crit/crit_04"
+    ]
+  },
+  "hit.dagger.knockback": {
+    "sounds": [
+      "audiora:hit/dagger/knockback/hit_dagger_04",
+      "audiora:hit/dagger/knockback/hit_dagger_05",
+      "audiora:hit/dagger/knockback/hit_dagger_06"
+    ]
+  },
+  "hit.dagger.strong": {
+    "sounds": [
+      "audiora:hit/dagger/strong/hit_dagger_04",
+      "audiora:hit/dagger/strong/hit_dagger_05",
+      "audiora:hit/dagger/strong/hit_dagger_06"
+    ]
+  },
+  "hit.dagger.sweep": {
+    "sounds": [
+      "audiora:hit/dagger/sweep/hit_dagger_01",
+      "audiora:hit/dagger/sweep/hit_dagger_02",
+      "audiora:hit/dagger/sweep/hit_dagger_03"
+    ]
+  },
+  "hit.dagger.weak": {
+    "sounds": [
+      "audiora:hit/dagger/weak/hit_dagger_01",
+      "audiora:hit/dagger/weak/hit_dagger_02",
+      "audiora:hit/dagger/weak/hit_dagger_03"
+    ]
+  },
+  "hit.gauntlet.crit": {
+    "sounds": [
+      "audiora:hit/gauntlet/crit/crit_01",
+      "audiora:hit/gauntlet/crit/crit_02",
+      "audiora:hit/gauntlet/crit/crit_03",
+      "audiora:hit/gauntlet/crit/crit_04"
+    ]
+  },
+  "hit.gauntlet.knockback": {
+    "sounds": [
+      "audiora:hit/gauntlet/knockback/hit_gauntlet_01",
+      "audiora:hit/gauntlet/knockback/hit_gauntlet_02",
+      "audiora:hit/gauntlet/knockback/hit_gauntlet_03"
+    ]
+  },
+  "hit.gauntlet.strong": {
+    "sounds": [
+      "audiora:hit/gauntlet/strong/hit_gauntlet_04",
+      "audiora:hit/gauntlet/strong/hit_gauntlet_05",
+      "audiora:hit/gauntlet/strong/hit_gauntlet_06"
+    ]
+  },
+  "hit.gauntlet.sweep": {
+    "sounds": [
+      "audiora:hit/gauntlet/sweep/hit_gauntlet_07"
+    ]
+  },
+  "hit.gauntlet.weak": {
+    "sounds": [
+      "audiora:hit/gauntlet/weak/hit_gauntlet_08",
+      "audiora:hit/gauntlet/weak/hit_gauntlet_09",
+      "audiora:hit/gauntlet/weak/hit_gauntlet_10",
+      "audiora:hit/gauntlet/weak/hit_gauntlet_11"
+    ]
+  },
+  "hit.glaive.crit": {
+    "sounds": [
+      "audiora:hit/glaive/crit/crit_01",
+      "audiora:hit/glaive/crit/crit_02",
+      "audiora:hit/glaive/crit/crit_03",
+      "audiora:hit/glaive/crit/crit_04"
+    ]
+  },
+  "hit.katana.crit": {
+    "sounds": [
+      "audiora:hit/katana/crit/crit_01",
+      "audiora:hit/katana/crit/crit_02",
+      "audiora:hit/katana/crit/crit_03",
+      "audiora:hit/katana/crit/crit_04"
+    ]
+  },
+  "hit.katana.knockback": {
+    "sounds": [
+      "audiora:hit/katana/knockback/hit_katana_01",
+      "audiora:hit/katana/knockback/hit_katana_02"
+    ]
+  },
+  "hit.katana.strong": {
+    "sounds": [
+      "audiora:hit/katana/strong/hit_katana_01",
+      "audiora:hit/katana/strong/hit_katana_02"
+    ]
+  },
+  "hit.katana.sweep": {
+    "sounds": [
+      "audiora:hit/katana/sweep/hit_katana_03",
+      "audiora:hit/katana/sweep/hit_katana_04"
+    ]
+  },
+  "hit.katana.weak": {
+    "sounds": [
+      "audiora:hit/katana/weak/hit_katana_03",
+      "audiora:hit/katana/weak/hit_katana_04"
+    ]
+  },
+  "hit.mace.crit": {
+    "sounds": [
+      "audiora:hit/mace/crit/crit_01",
+      "audiora:hit/mace/crit/crit_02",
+      "audiora:hit/mace/crit/crit_03",
+      "audiora:hit/mace/crit/crit_04"
+    ]
+  },
+  "hit.mace.knockback": {
+    "sounds": [
+      "audiora:hit/mace/knockback/hit_hammer_05",
+      "audiora:hit/mace/knockback/hit_hammer_06",
+      "audiora:hit/mace/knockback/hit_hammer_07",
+      "audiora:hit/mace/knockback/hit_hammer_08"
+    ]
+  },
+  "hit.mace.strong": {
+    "sounds": [
+      "audiora:hit/mace/strong/hit_hammer_05",
+      "audiora:hit/mace/strong/hit_hammer_06",
+      "audiora:hit/mace/strong/hit_hammer_07",
+      "audiora:hit/mace/strong/hit_hammer_08"
+    ]
+  },
+  "hit.mace.sweep": {
+    "sounds": [
+      "audiora:hit/mace/sweep/hit_hammer_01",
+      "audiora:hit/mace/sweep/hit_hammer_02",
+      "audiora:hit/mace/sweep/hit_hammer_03",
+      "audiora:hit/mace/sweep/hit_hammer_04"
+    ]
+  },
+  "hit.mace.weak": {
+    "sounds": [
+      "audiora:hit/mace/weak/hit_hammer_01",
+      "audiora:hit/mace/weak/hit_hammer_02",
+      "audiora:hit/mace/weak/hit_hammer_03",
+      "audiora:hit/mace/weak/hit_hammer_04"
+    ]
+  },
+  "hit.scythe.crit": {
+    "sounds": [
+      "audiora:hit/scythe/crit/crit_01",
+      "audiora:hit/scythe/crit/crit_02",
+      "audiora:hit/scythe/crit/crit_03",
+      "audiora:hit/scythe/crit/crit_04"
+    ]
+  },
+  "hit.scythe.knockback": {
+    "sounds": [
+      "audiora:hit/scythe/knockback/hit_scythe_04",
+      "audiora:hit/scythe/knockback/hit_scythe_05",
+      "audiora:hit/scythe/knockback/hit_scythe_06"
+    ]
+  },
+  "hit.scythe.strong": {
+    "sounds": [
+      "audiora:hit/scythe/strong/hit_scythe_04",
+      "audiora:hit/scythe/strong/hit_scythe_05",
+      "audiora:hit/scythe/strong/hit_scythe_06"
+    ]
+  },
+  "hit.scythe.sweep": {
+    "sounds": [
+      "audiora:hit/scythe/sweep/hit_scythe_01",
+      "audiora:hit/scythe/sweep/hit_scythe_02",
+      "audiora:hit/scythe/sweep/hit_scythe_03"
+    ]
+  },
+  "hit.scythe.weak": {
+    "sounds": [
+      "audiora:hit/scythe/weak/hit_scythe_01",
+      "audiora:hit/scythe/weak/hit_scythe_02",
+      "audiora:hit/scythe/weak/hit_scythe_03"
+    ]
+  },
+  "hit.sickle.crit": {
+    "sounds": [
+      "audiora:hit/sickle/crit/crit_01",
+      "audiora:hit/sickle/crit/crit_02",
+      "audiora:hit/sickle/crit/crit_03",
+      "audiora:hit/sickle/crit/crit_04"
+    ]
+  },
+  "hit.sickle.knockback": {
+    "sounds": [
+      "audiora:hit/sickle/knockback/hit_sickle_06",
+      "audiora:hit/sickle/knockback/hit_sickle_07"
+    ]
+  },
+  "hit.sickle.strong": {
+    "sounds": [
+      "audiora:hit/sickle/strong/hit_sickle_06",
+      "audiora:hit/sickle/strong/hit_sickle_07"
+    ]
+  },
+  "hit.sickle.sweep": {
+    "sounds": [
+      "audiora:hit/sickle/sweep/hit_sickle_01",
+      "audiora:hit/sickle/sweep/hit_sickle_02",
+      "audiora:hit/sickle/sweep/hit_sickle_03",
+      "audiora:hit/sickle/sweep/hit_sickle_04",
+      "audiora:hit/sickle/sweep/hit_sickle_05"
+    ]
+  },
+  "hit.sickle.weak": {
+    "sounds": [
+      "audiora:hit/sickle/weak/hit_sickle_01",
+      "audiora:hit/sickle/weak/hit_sickle_02",
+      "audiora:hit/sickle/weak/hit_sickle_03",
+      "audiora:hit/sickle/weak/hit_sickle_04",
+      "audiora:hit/sickle/weak/hit_sickle_05"
+    ]
+  },
+  "hit.spear.crit": {
+    "sounds": [
+      "audiora:hit/spear/crit/crit_01",
+      "audiora:hit/spear/crit/crit_02",
+      "audiora:hit/spear/crit/crit_03",
+      "audiora:hit/spear/crit/crit_04"
+    ]
+  },
+  "hit.spear.knockback": {
+    "sounds": [
+      "audiora:hit/spear/knockback/hit_spear_05"
+    ]
+  },
+  "hit.spear.strong": {
+    "sounds": [
+      "audiora:hit/spear/strong/hit_spear_01",
+      "audiora:hit/spear/strong/hit_spear_02",
+      "audiora:hit/spear/strong/hit_spear_03",
+      "audiora:hit/spear/strong/hit_spear_04"
+    ]
+  },
+  "hit.spear.sweep": {
+    "sounds": [
+      "audiora:hit/spear/sweep/hit_spear_01",
+      "audiora:hit/spear/sweep/hit_spear_02",
+      "audiora:hit/spear/sweep/hit_spear_03",
+      "audiora:hit/spear/sweep/hit_spear_04"
+    ]
+  },
+  "hit.spear.weak": {
+    "sounds": [
+      "audiora:hit/spear/weak/hit_spear_06"
+    ]
+  },
+  "hit.staff.crit": {
+    "sounds": [
+      "audiora:hit/staff/crit/crit_01",
+      "audiora:hit/staff/crit/crit_02",
+      "audiora:hit/staff/crit/crit_03",
+      "audiora:hit/staff/crit/crit_04"
+    ]
+  },
+  "hit.staff.knockback": {
+    "sounds": [
+      "audiora:hit/staff/knockback/hit_staff_04",
+      "audiora:hit/staff/knockback/hit_staff_05",
+      "audiora:hit/staff/knockback/hit_staff_06"
+    ]
+  },
+  "hit.staff.strong": {
+    "sounds": [
+      "audiora:hit/staff/strong/hit_staff_04",
+      "audiora:hit/staff/strong/hit_staff_05",
+      "audiora:hit/staff/strong/hit_staff_06"
+    ]
+  },
+  "hit.staff.sweep": {
+    "sounds": [
+      "audiora:hit/staff/sweep/hit_staff_01",
+      "audiora:hit/staff/sweep/hit_staff_02",
+      "audiora:hit/staff/sweep/hit_staff_03"
+    ]
+  },
+  "hit.staff.weak": {
+    "sounds": [
+      "audiora:hit/staff/weak/hit_staff_07",
+      "audiora:hit/staff/weak/hit_staff_08",
+      "audiora:hit/staff/weak/hit_staff_09"
+    ]
+  },
+  "hit.weapon_n_tool.axe.strong": {
+    "sounds": [
+      "audiora:hit/weapon_n_tool/axe/strong/hit_axe_strong_01",
+      "audiora:hit/weapon_n_tool/axe/strong/hit_axe_strong_02",
+      "audiora:hit/weapon_n_tool/axe/strong/hit_axe_strong_03",
+      "audiora:hit/weapon_n_tool/axe/strong/hit_axe_strong_04",
+      "audiora:hit/weapon_n_tool/axe/strong/hit_axe_strong_05"
+    ]
+  },
+  "hit.weapon_n_tool.axe.weak": {
+    "sounds": [
+      "audiora:hit/weapon_n_tool/axe/weak/hit_axe_weak_01"
+    ]
+  },
+  "hit.weapon_n_tool.general.crit": {
+    "sounds": [
+      "audiora:hit/weapon_n_tool/general/crit/crit_01",
+      "audiora:hit/weapon_n_tool/general/crit/crit_02",
+      "audiora:hit/weapon_n_tool/general/crit/crit_03",
+      "audiora:hit/weapon_n_tool/general/crit/crit_04"
+    ]
+  },
+  "hit.weapon_n_tool.general.knockback": {
+    "sounds": [
+      "audiora:hit/weapon_n_tool/general/knockback/hit_sword_knockback_01",
+      "audiora:hit/weapon_n_tool/general/knockback/hit_sword_knockback_02",
+      "audiora:hit/weapon_n_tool/general/knockback/hit_sword_knockback_03",
+      "audiora:hit/weapon_n_tool/general/knockback/hit_sword_knockback_04",
+      "audiora:hit/weapon_n_tool/general/knockback/hit_sword_knockback_05",
+      "audiora:hit/weapon_n_tool/general/knockback/hit_sword_knockback_06",
+      "audiora:hit/weapon_n_tool/general/knockback/hit_sword_knockback_07",
+      "audiora:hit/weapon_n_tool/general/knockback/hit_sword_knockback_08"
+    ]
+  },
+  "hit.weapon_n_tool.general.strong": {
+    "sounds": [
+      "audiora:hit/weapon_n_tool/general/strong/hit_axe_strong_01",
+      "audiora:hit/weapon_n_tool/general/strong/hit_axe_strong_02",
+      "audiora:hit/weapon_n_tool/general/strong/hit_axe_strong_03",
+      "audiora:hit/weapon_n_tool/general/strong/hit_axe_strong_04",
+      "audiora:hit/weapon_n_tool/general/strong/hit_axe_strong_05"
+    ]
+  },
+  "hit.weapon_n_tool.general.weak": {
+    "sounds": [
+      "audiora:hit/weapon_n_tool/general/weak/hit_axe_weak_01"
+    ]
+  },
+  "hit.weapon_n_tool.sword.crit": {
+    "sounds": [
+      "audiora:hit/weapon_n_tool/sword/crit/crit1",
+      "audiora:hit/weapon_n_tool/sword/crit/crit2",
+      "audiora:hit/weapon_n_tool/sword/crit/crit3"
+    ]
+  },
+  "hit.weapon_n_tool.sword.knockback": {
+    "sounds": [
+      "audiora:hit/weapon_n_tool/sword/knockback/hit_sword_knockback_01",
+      "audiora:hit/weapon_n_tool/sword/knockback/hit_sword_knockback_02",
+      "audiora:hit/weapon_n_tool/sword/knockback/hit_sword_knockback_03",
+      "audiora:hit/weapon_n_tool/sword/knockback/hit_sword_knockback_04",
+      "audiora:hit/weapon_n_tool/sword/knockback/hit_sword_knockback_05",
+      "audiora:hit/weapon_n_tool/sword/knockback/hit_sword_knockback_06",
+      "audiora:hit/weapon_n_tool/sword/knockback/hit_sword_knockback_07",
+      "audiora:hit/weapon_n_tool/sword/knockback/hit_sword_knockback_08"
+    ]
+  },
+  "hit.weapon_n_tool.sword.strong": {
+    "sounds": [
+      "audiora:hit/weapon_n_tool/sword/strong/hit_sword_strong_01",
+      "audiora:hit/weapon_n_tool/sword/strong/hit_sword_strong_02",
+      "audiora:hit/weapon_n_tool/sword/strong/hit_sword_strong_03",
+      "audiora:hit/weapon_n_tool/sword/strong/hit_sword_strong_04"
+    ]
+  },
+  "hit.weapon_n_tool.sword.sweep": {
+    "sounds": [
+      "audiora:hit/weapon_n_tool/sword/sweep/hit_sword_sweep_01",
+      "audiora:hit/weapon_n_tool/sword/sweep/hit_sword_sweep_02",
+      "audiora:hit/weapon_n_tool/sword/sweep/hit_sword_sweep_03",
+      "audiora:hit/weapon_n_tool/sword/sweep/hit_sword_sweep_04",
+      "audiora:hit/weapon_n_tool/sword/sweep/hit_sword_sweep_05",
+      "audiora:hit/weapon_n_tool/sword/sweep/hit_sword_sweep_06",
+      "audiora:hit/weapon_n_tool/sword/sweep/hit_sword_sweep_07",
+      "audiora:hit/weapon_n_tool/sword/sweep/hit_sword_sweep_08",
+      "audiora:hit/weapon_n_tool/sword/sweep/sweep1",
+      "audiora:hit/weapon_n_tool/sword/sweep/sweep2",
+      "audiora:hit/weapon_n_tool/sword/sweep/sweep3",
+      "audiora:hit/weapon_n_tool/sword/sweep/sweep4",
+      "audiora:hit/weapon_n_tool/sword/sweep/sweep5",
+      "audiora:hit/weapon_n_tool/sword/sweep/sweep6",
+      "audiora:hit/weapon_n_tool/sword/sweep/sweep7",
+      "audiora:hit/weapon_n_tool/sword/sweep/sweep8"
+    ]
+  },
+  "hit.weapon_n_tool.sword.weak": {
+    "sounds": [
+      "audiora:hit/weapon_n_tool/sword/weak/hit_sword_weak_01",
+      "audiora:hit/weapon_n_tool/sword/weak/hit_sword_weak_02",
+      "audiora:hit/weapon_n_tool/sword/weak/hit_sword_weak_03",
+      "audiora:hit/weapon_n_tool/sword/weak/hit_sword_weak_04",
+      "audiora:hit/weapon_n_tool/sword/weak/weak1",
+      "audiora:hit/weapon_n_tool/sword/weak/weak2",
+      "audiora:hit/weapon_n_tool/sword/weak/weak3"
+    ]
+  },
+  "hit.whip.knockback": {
+    "sounds": [
+      "audiora:hit/whip/knockback/hit_whip_05",
+      "audiora:hit/whip/knockback/hit_whip_06",
+      "audiora:hit/whip/knockback/hit_whip_07",
+      "audiora:hit/whip/knockback/hit_whip_08"
+    ]
+  },
+  "hit.whip.strong": {
+    "sounds": [
+      "audiora:hit/whip/strong/hit_whip_01",
+      "audiora:hit/whip/strong/hit_whip_02",
+      "audiora:hit/whip/strong/hit_whip_03",
+      "audiora:hit/whip/strong/hit_whip_04"
+    ]
+  },
+  "hit.whip.sweep": {
+    "sounds": [
+      "audiora:hit/whip/sweep/hit_whip_01",
+      "audiora:hit/whip/sweep/hit_whip_02",
+      "audiora:hit/whip/sweep/hit_whip_03",
+      "audiora:hit/whip/sweep/hit_whip_04"
+    ]
+  },
+  "hit.whip.weak": {
+    "sounds": [
+      "audiora:hit/whip/weak/hit_whip_09",
+      "audiora:hit/whip/weak/hit_whip_10",
+      "audiora:hit/whip/weak/hit_whip_11",
+      "audiora:hit/whip/weak/hit_whip_12"
+    ]
+  },
+  "select.axe.general": {
+    "sounds": [
+      "audiora:select/axe/general/select_axe1",
+      "audiora:select/axe/general/select_general_01",
+      "audiora:select/axe/general/select_general_02",
+      "audiora:select/axe/general/select_general_03"
+    ]
+  },
+  "select.bow": {
+    "sounds": [
+      "audiora:select/bow/select_bow1",
+      "audiora:select/bow/select_bow_01"
+    ]
+  },
+  "select.club": {
+    "sounds": [
+      "audiora:select/club/select_club_01",
+      "audiora:select/club/select_club_02",
+      "audiora:select/club/select_club_03"
+    ]
+  },
+  "select.crossbow": {
+    "sounds": [
+      "audiora:select/crossbow/select_bow_01",
+      "audiora:select/crossbow/select_crossbow1"
+    ]
+  },
+  "select.glaive": {
+    "sounds": [
+      "audiora:select/glaive/select_glaive_01",
+      "audiora:select/glaive/select_glaive_02",
+      "audiora:select/glaive/select_glaive_03",
+      "audiora:select/glaive/select_glaive_04"
+    ]
+  },
+  "select.hoe.general": {
+    "sounds": [
+      "audiora:select/hoe/general/select_general_01",
+      "audiora:select/hoe/general/select_general_02",
+      "audiora:select/hoe/general/select_general_03"
+    ]
+  },
+  "select.katana": {
+    "sounds": [
+      "audiora:select/katana/select_katana_01"
+    ]
+  },
+  "select.mace": {
+    "sounds": [
+      "audiora:select/mace/select_mace1",
+      "audiora:select/mace/select_mace_01",
+      "audiora:select/mace/select_mace_02",
+      "audiora:select/mace/select_mace_03"
+    ]
+  },
+  "select.pickaxe.copper": {
+    "sounds": [
+      "audiora:select/pickaxe/copper/select_pickaxe_metal_01",
+      "audiora:select/pickaxe/copper/select_pickaxe_metal_02"
+    ]
+  },
+  "select.pickaxe.diamond": {
+    "sounds": [
+      "audiora:select/pickaxe/diamond/select_pickaxe_metal_01",
+      "audiora:select/pickaxe/diamond/select_pickaxe_metal_02"
+    ]
+  },
+  "select.pickaxe.general": {
+    "sounds": [
+      "audiora:select/pickaxe/general/select_pickaxe1",
+      "audiora:select/pickaxe/general/select_pickaxe_metal_01",
+      "audiora:select/pickaxe/general/select_pickaxe_metal_02"
+    ]
+  },
+  "select.pickaxe.gold": {
+    "sounds": [
+      "audiora:select/pickaxe/gold/select_pickaxe_metal_01",
+      "audiora:select/pickaxe/gold/select_pickaxe_metal_02"
+    ]
+  },
+  "select.pickaxe.iron": {
+    "sounds": [
+      "audiora:select/pickaxe/iron/select_pickaxe_metal_01",
+      "audiora:select/pickaxe/iron/select_pickaxe_metal_02"
+    ]
+  },
+  "select.pickaxe.netherite": {
+    "sounds": [
+      "audiora:select/pickaxe/netherite/select_pickaxe_metal_01",
+      "audiora:select/pickaxe/netherite/select_pickaxe_metal_02"
+    ]
+  },
+  "select.pickaxe.stone": {
+    "sounds": [
+      "audiora:select/pickaxe/stone/select_general_01",
+      "audiora:select/pickaxe/stone/select_general_02",
+      "audiora:select/pickaxe/stone/select_general_03"
+    ]
+  },
+  "select.pickaxe.wooden": {
+    "sounds": [
+      "audiora:select/pickaxe/wooden/select_general_01",
+      "audiora:select/pickaxe/wooden/select_general_02",
+      "audiora:select/pickaxe/wooden/select_general_03"
+    ]
+  },
+  "select.shovel.general": {
+    "sounds": [
+      "audiora:select/shovel/general/select_general_01",
+      "audiora:select/shovel/general/select_general_02",
+      "audiora:select/shovel/general/select_general_03"
+    ]
+  },
+  "select.spear": {
+    "sounds": [
+      "audiora:select/spear/select_spear1",
+      "audiora:select/spear/select_spear_01"
+    ]
+  },
+  "select.staff": {
+    "sounds": [
+      "audiora:select/staff/select_staff_01",
+      "audiora:select/staff/select_staff_02",
+      "audiora:select/staff/select_staff_03"
+    ]
+  },
+  "select.sword.copper": {
+    "sounds": [
+      "audiora:select/sword/copper/select_sword_metal_01",
+      "audiora:select/sword/copper/select_sword_metal_02",
+      "audiora:select/sword/copper/select_sword_metal_03"
+    ]
+  },
+  "select.sword.diamond": {
+    "sounds": [
+      "audiora:select/sword/diamond/select_sword_metal_01",
+      "audiora:select/sword/diamond/select_sword_metal_02",
+      "audiora:select/sword/diamond/select_sword_metal_03"
+    ]
+  },
+  "select.sword.general": {
+    "sounds": [
+      "audiora:select/sword/general/select_sword1",
+      "audiora:select/sword/general/select_sword_metal_01",
+      "audiora:select/sword/general/select_sword_metal_02",
+      "audiora:select/sword/general/select_sword_metal_03"
+    ]
+  },
+  "select.sword.gold": {
+    "sounds": [
+      "audiora:select/sword/gold/select_sword_metal_01",
+      "audiora:select/sword/gold/select_sword_metal_02",
+      "audiora:select/sword/gold/select_sword_metal_03"
+    ]
+  },
+  "select.sword.iron": {
+    "sounds": [
+      "audiora:select/sword/iron/select_sword_metal_01",
+      "audiora:select/sword/iron/select_sword_metal_02",
+      "audiora:select/sword/iron/select_sword_metal_03"
+    ]
+  },
+  "select.sword.netherite": {
+    "sounds": [
+      "audiora:select/sword/netherite/select_sword_metal_01",
+      "audiora:select/sword/netherite/select_sword_metal_02",
+      "audiora:select/sword/netherite/select_sword_metal_03"
+    ]
+  },
+  "select.sword.stone": {
+    "sounds": [
+      "audiora:select/sword/stone/select_general_01",
+      "audiora:select/sword/stone/select_general_02",
+      "audiora:select/sword/stone/select_general_03"
+    ]
+  },
+  "select.sword.wooden": {
+    "sounds": [
+      "audiora:select/sword/wooden/select_general_01",
+      "audiora:select/sword/wooden/select_general_02",
+      "audiora:select/sword/wooden/select_general_03"
+    ]
+  },
+  "select.trident": {
+    "sounds": [
+      "audiora:select/trident/select_trident",
+      "audiora:select/trident/select_trident1"
+    ]
+  },
+  "select.whip": {
+    "sounds": [
+      "audiora:select/whip/select_whip_01",
+      "audiora:select/whip/select_whip_02",
+      "audiora:select/whip/select_whip_03"
+    ]
+  },
+  "swing.axe.copper": {
+    "sounds": [
+      "audiora:swing/axe/copper/swing_axe_heavy_01",
+      "audiora:swing/axe/copper/swing_axe_heavy_02",
+      "audiora:swing/axe/copper/swing_axe_heavy_03"
+    ]
+  },
+  "swing.axe.diamond": {
+    "sounds": [
+      "audiora:swing/axe/diamond/swing_axe_heavy_01",
+      "audiora:swing/axe/diamond/swing_axe_heavy_02",
+      "audiora:swing/axe/diamond/swing_axe_heavy_03"
+    ]
+  },
+  "swing.axe.general": {
+    "sounds": [
+      "audiora:swing/axe/general/swing_axe1",
+      "audiora:swing/axe/general/swing_axe_heavy_01",
+      "audiora:swing/axe/general/swing_axe_heavy_02",
+      "audiora:swing/axe/general/swing_axe_heavy_03"
+    ]
+  },
+  "swing.axe.gold": {
+    "sounds": [
+      "audiora:swing/axe/gold/swing_axe_heavy_01",
+      "audiora:swing/axe/gold/swing_axe_heavy_02",
+      "audiora:swing/axe/gold/swing_axe_heavy_03"
+    ]
+  },
+  "swing.axe.iron": {
+    "sounds": [
+      "audiora:swing/axe/iron/swing_axe_heavy_01",
+      "audiora:swing/axe/iron/swing_axe_heavy_02",
+      "audiora:swing/axe/iron/swing_axe_heavy_03"
+    ]
+  },
+  "swing.axe.netherite": {
+    "sounds": [
+      "audiora:swing/axe/netherite/swing_axe_heavy_01",
+      "audiora:swing/axe/netherite/swing_axe_heavy_02",
+      "audiora:swing/axe/netherite/swing_axe_heavy_03"
+    ]
+  },
+  "swing.axe.stone": {
+    "sounds": [
+      "audiora:swing/axe/stone/swing_axe_01",
+      "audiora:swing/axe/stone/swing_axe_02",
+      "audiora:swing/axe/stone/swing_axe_03"
+    ]
+  },
+  "swing.axe.wooden": {
+    "sounds": [
+      "audiora:swing/axe/wooden/swing_axe_01",
+      "audiora:swing/axe/wooden/swing_axe_02",
+      "audiora:swing/axe/wooden/swing_axe_03"
+    ]
+  },
+  "swing.club": {
+    "sounds": [
+      "audiora:swing/club/swing_club_01",
+      "audiora:swing/club/swing_club_02",
+      "audiora:swing/club/swing_club_03"
+    ]
+  },
+  "swing.dagger": {
+    "sounds": [
+      "audiora:swing/dagger/swing_dagger_01",
+      "audiora:swing/dagger/swing_dagger_02",
+      "audiora:swing/dagger/swing_dagger_03",
+      "audiora:swing/dagger/swing_dagger_04"
+    ]
+  },
+  "swing.empty_hand": {
+    "sounds": [
+      "audiora:swing/empty_hand/punch_01",
+      "audiora:swing/empty_hand/punch_02",
+      "audiora:swing/empty_hand/punch_03",
+      "audiora:swing/empty_hand/punch_04",
+      "audiora:swing/empty_hand/punch_05",
+      "audiora:swing/empty_hand/punch_06",
+      "audiora:swing/empty_hand/punch_07",
+      "audiora:swing/empty_hand/punch_08"
+    ]
+  },
+  "swing.gauntlet": {
+    "sounds": [
+      "audiora:swing/gauntlet/swing_gauntlet_01",
+      "audiora:swing/gauntlet/swing_gauntlet_02",
+      "audiora:swing/gauntlet/swing_gauntlet_03",
+      "audiora:swing/gauntlet/swing_gauntlet_04",
+      "audiora:swing/gauntlet/swing_gauntlet_05",
+      "audiora:swing/gauntlet/swing_gauntlet_06",
+      "audiora:swing/gauntlet/swing_gauntlet_07",
+      "audiora:swing/gauntlet/swing_gauntlet_08"
+    ]
+  },
+  "swing.glaive": {
+    "sounds": [
+      "audiora:swing/glaive/swing_glaive_01",
+      "audiora:swing/glaive/swing_glaive_02",
+      "audiora:swing/glaive/swing_glaive_03",
+      "audiora:swing/glaive/swing_glaive_04",
+      "audiora:swing/glaive/swing_glaive_05"
+    ]
+  },
+  "swing.katana": {
+    "sounds": [
+      "audiora:swing/katana/swing_katana_01",
+      "audiora:swing/katana/swing_katana_02",
+      "audiora:swing/katana/swing_katana_03"
+    ]
+  },
+  "swing.mace": {
+    "sounds": [
+      "audiora:swing/mace/swing_hammer_01",
+      "audiora:swing/mace/swing_hammer_02",
+      "audiora:swing/mace/swing_hammer_03"
+    ]
+  },
+  "swing.pickaxe.general": {
+    "sounds": [
+      "audiora:swing/pickaxe/general/swing_pickaxe_01",
+      "audiora:swing/pickaxe/general/swing_pickaxe_02",
+      "audiora:swing/pickaxe/general/swing_pickaxe_03"
+    ]
+  },
+  "swing.rods": {
+    "sounds": [
+      "audiora:swing/rods/swing_sword_wooden_01",
+      "audiora:swing/rods/swing_sword_wooden_02",
+      "audiora:swing/rods/swing_sword_wooden_03",
+      "audiora:swing/rods/swing_sword_wooden_04"
+    ]
+  },
+  "swing.scythe": {
+    "sounds": [
+      "audiora:swing/scythe/swing_scythe_01",
+      "audiora:swing/scythe/swing_scythe_02",
+      "audiora:swing/scythe/swing_scythe_03",
+      "audiora:swing/scythe/swing_scythe_04",
+      "audiora:swing/scythe/swing_scythe_05",
+      "audiora:swing/scythe/swing_scythe_06",
+      "audiora:swing/scythe/swing_scythe_07"
+    ]
+  },
+  "swing.sickle": {
+    "sounds": [
+      "audiora:swing/sickle/swing_sickle_01",
+      "audiora:swing/sickle/swing_sickle_02",
+      "audiora:swing/sickle/swing_sickle_03",
+      "audiora:swing/sickle/swing_sickle_04",
+      "audiora:swing/sickle/swing_sickle_05"
+    ]
+  },
+  "swing.spear": {
+    "sounds": [
+      "audiora:swing/spear/swing_spear_01",
+      "audiora:swing/spear/swing_spear_02",
+      "audiora:swing/spear/swing_spear_03"
+    ]
+  },
+  "swing.staff": {
+    "sounds": [
+      "audiora:swing/staff/swing_staff_01",
+      "audiora:swing/staff/swing_staff_02",
+      "audiora:swing/staff/swing_staff_03",
+      "audiora:swing/staff/swing_staff_04",
+      "audiora:swing/staff/swing_staff_05",
+      "audiora:swing/staff/swing_staff_06",
+      "audiora:swing/staff/swing_staff_07",
+      "audiora:swing/staff/swing_staff_08",
+      "audiora:swing/staff/swing_staff_09"
+    ]
+  },
+  "swing.sword.copper": {
+    "sounds": [
+      "audiora:swing/sword/copper/swing_sword_metal_01",
+      "audiora:swing/sword/copper/swing_sword_metal_02",
+      "audiora:swing/sword/copper/swing_sword_metal_03",
+      "audiora:swing/sword/copper/swing_sword_metal_04",
+      "audiora:swing/sword/copper/swing_sword_metal_05"
+    ]
+  },
+  "swing.sword.diamond": {
+    "sounds": [
+      "audiora:swing/sword/diamond/swing_sword_metal_01",
+      "audiora:swing/sword/diamond/swing_sword_metal_02",
+      "audiora:swing/sword/diamond/swing_sword_metal_03",
+      "audiora:swing/sword/diamond/swing_sword_metal_04",
+      "audiora:swing/sword/diamond/swing_sword_metal_05"
+    ]
+  },
+  "swing.sword.general": {
+    "sounds": [
+      "audiora:swing/sword/general/swing_sword1",
+      "audiora:swing/sword/general/swing_sword2",
+      "audiora:swing/sword/general/swing_sword_metal_01",
+      "audiora:swing/sword/general/swing_sword_metal_02",
+      "audiora:swing/sword/general/swing_sword_metal_03",
+      "audiora:swing/sword/general/swing_sword_metal_04",
+      "audiora:swing/sword/general/swing_sword_metal_05"
+    ]
+  },
+  "swing.sword.gold": {
+    "sounds": [
+      "audiora:swing/sword/gold/swing_sword_metal_01",
+      "audiora:swing/sword/gold/swing_sword_metal_02",
+      "audiora:swing/sword/gold/swing_sword_metal_03",
+      "audiora:swing/sword/gold/swing_sword_metal_04",
+      "audiora:swing/sword/gold/swing_sword_metal_05"
+    ]
+  },
+  "swing.sword.iron": {
+    "sounds": [
+      "audiora:swing/sword/iron/swing_sword_metal_01",
+      "audiora:swing/sword/iron/swing_sword_metal_02",
+      "audiora:swing/sword/iron/swing_sword_metal_03",
+      "audiora:swing/sword/iron/swing_sword_metal_04",
+      "audiora:swing/sword/iron/swing_sword_metal_05"
+    ]
+  },
+  "swing.sword.netherite": {
+    "sounds": [
+      "audiora:swing/sword/netherite/swing_sword_metal_01",
+      "audiora:swing/sword/netherite/swing_sword_metal_02",
+      "audiora:swing/sword/netherite/swing_sword_metal_03",
+      "audiora:swing/sword/netherite/swing_sword_metal_04",
+      "audiora:swing/sword/netherite/swing_sword_metal_05"
+    ]
+  },
+  "swing.sword.stone": {
+    "sounds": [
+      "audiora:swing/sword/stone/swing_sword_stone_01",
+      "audiora:swing/sword/stone/swing_sword_stone_02"
+    ]
+  },
+  "swing.sword.wooden": {
+    "sounds": [
+      "audiora:swing/sword/wooden/swing_sword_wooden_01",
+      "audiora:swing/sword/wooden/swing_sword_wooden_02",
+      "audiora:swing/sword/wooden/swing_sword_wooden_03",
+      "audiora:swing/sword/wooden/swing_sword_wooden_04"
+    ]
+  },
+  "swing.trident": {
+    "sounds": [
+      "audiora:swing/trident/swing_trident_01",
+      "audiora:swing/trident/swing_trident_02",
+      "audiora:swing/trident/swing_trident_03"
+    ]
+  },
+  "swing.whip": {
+    "sounds": [
+      "audiora:swing/whip/swing_whip_01",
+      "audiora:swing/whip/swing_whip_02",
+      "audiora:swing/whip/swing_whip_03",
+      "audiora:swing/whip/swing_whip_04"
+    ]
+  },
+  "use.bow.charge": {
+    "sounds": [
+      "audiora:use/bow/charge/use_bow_charge_01",
+      "audiora:use/bow/charge/use_bow_charge_02",
+      "audiora:use/bow/charge/use_bow_charge_03",
+      "audiora:use/bow/charge/use_bow_charge_04"
+    ]
+  },
+  "use.trident.charge": {
+    "sounds": [
+      "audiora:use/trident/charge/use_trident_charge_01"
+    ]
+  },
+  "vanilla.entity.arrow.hit": {
+    "sounds": [
+      "audiora:vanilla/entity/arrow/hit/arrow_hit_01",
+      "audiora:vanilla/entity/arrow/hit/arrow_hit_02",
+      "audiora:vanilla/entity/arrow/hit/arrow_hit_03",
+      "audiora:vanilla/entity/arrow/hit/arrow_hit_04",
+      "audiora:vanilla/entity/arrow/hit/arrow_hit_05",
+      "audiora:vanilla/entity/arrow/hit/arrow_hit_06"
+    ]
+  },
+  "vanilla.entity.arrow.shoot": {
+    "sounds": [
+      "audiora:vanilla/entity/arrow/shoot/arrow_shoot_01",
+      "audiora:vanilla/entity/arrow/shoot/arrow_shoot_02",
+      "audiora:vanilla/entity/arrow/shoot/arrow_shoot_03"
+    ]
+  },
+  "vanilla.entity.experience_orb.pickup": {
+    "sounds": [
+      "audiora:vanilla/entity/experience_orb/pickup/experience_orb_pickup"
+    ]
+  },
+  "vanilla.entity.player.levelup": {
+    "sounds": [
+      "audiora:vanilla/entity/player/levelup/levelup"
+    ]
+  },
+  "vanilla.item.trident.throw": {
+    "sounds": [
+      "audiora:vanilla/item/trident/throw/trident_throw_01",
+      "audiora:vanilla/item/trident/throw/trident_throw_02",
+      "audiora:vanilla/item/trident/throw/trident_throw_03",
+      "audiora:vanilla/item/trident/throw/trident_throw_04"
+    ]
+  }
+}
