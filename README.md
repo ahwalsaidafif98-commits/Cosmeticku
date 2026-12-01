@@ -1,4 +1,4 @@
-# Soundify Reborn - Forge 1.8.9
+# Soundify - Forge 1.8.9
 
 Forge 1.8.9 port of Soundify (original mod by gduck, used with permission).
 Uses the Soundify sound pack: combat, items, GUI, movement, effects and BedWars sounds,

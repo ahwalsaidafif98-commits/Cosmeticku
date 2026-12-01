@@ -23,11 +23,11 @@ jobs:
           ./gradle-2.14.1/bin/gradle setupCIWorkspace build --no-daemon --stacktrace
       - uses: actions/upload-artifact@v4
         with:
-          name: Soundify-Reborn-1.8.9
+          name: Soundify
           path: build/libs/*.jar
       - name: Release
         uses: softprops/action-gh-release@v2
         with:
           tag_name: latest
-          name: Soundify Reborn 1.8.9 (latest build)
-          files: build/libs/Soundify-Reborn-1.8.9-1.4.jar
+          name: Soundify 1.8.9 (latest build)
+          files: build/libs/Soundify-1.4.jar
