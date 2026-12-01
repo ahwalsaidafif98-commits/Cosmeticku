@@ -4,6 +4,7 @@
     "name": "VCraft Classic",
     "description": "HUD client-side (FPS, CPS, Keystrokes, Armor, Target HUD, dll) dan efek visual untuk Minecraft 1.8.9.",
     "version": "${version}",
+    "logoFile": "icon.png",
     "mcversion": "${mcversion}",
     "authorList": ["Dibuat ulang untuk 1.8.9"],
     "credits": "Terinspirasi dari VCraft Reborn oleh XylophVex_99 (dengan izin pemilik)"
