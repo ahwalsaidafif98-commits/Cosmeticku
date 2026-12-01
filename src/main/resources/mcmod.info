@@ -1,12 +1,11 @@
 [
   {
-    "modid": "soundifyreborn",
-    "name": "Soundify",
-    "description": "Soundify sounds for Forge 1.8.9: combat, items, GUI, movement, effects and BedWars.",
+    "modid": "vcraftclassic",
+    "name": "VCraft Classic",
+    "description": "HUD client-side (FPS, CPS, Keystrokes, Armor, Target HUD, dll) dan efek visual untuk Minecraft 1.8.9.",
     "version": "${version}",
-    "logoFile": "icon.png",
     "mcversion": "${mcversion}",
-    "authorList": ["gduck (original mod)"],
-    "credits": "Sounds and design by gduck, used with permission."
+    "authorList": ["Dibuat ulang untuk 1.8.9"],
+    "credits": "Terinspirasi dari VCraft Reborn oleh XylophVex_99 (dengan izin pemilik)"
   }
 ]
