@@ -1,0 +1,3844 @@
+{
+ "bed_sleep": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/interact/mount1"
+   },
+   {
+    "name": "soundify-reborn:player/interact/mount2"
+   },
+   {
+    "name": "soundify-reborn:player/interact/mount3"
+   }
+  ]
+ },
+ "boat_ride": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/interact/mount1"
+   },
+   {
+    "name": "soundify-reborn:player/interact/mount2"
+   },
+   {
+    "name": "soundify-reborn:player/interact/mount3"
+   }
+  ]
+ },
+ "minecart_ride": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/interact/mount1"
+   },
+   {
+    "name": "soundify-reborn:player/interact/mount2"
+   },
+   {
+    "name": "soundify-reborn:player/interact/mount3"
+   }
+  ]
+ },
+ "mob_ride": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/interact/mount1"
+   },
+   {
+    "name": "soundify-reborn:player/interact/mount2"
+   },
+   {
+    "name": "soundify-reborn:player/interact/mount3"
+   }
+  ]
+ },
+ "dirt_fall": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/fall/dirt1",
+    "volume": 0.5
+   },
+   {
+    "name": "soundify-reborn:block/fall/dirt2",
+    "volume": 0.5
+   },
+   {
+    "name": "soundify-reborn:block/fall/dirt3",
+    "volume": 0.5
+   },
+   {
+    "name": "soundify-reborn:block/fall/dirt4",
+    "volume": 0.5
+   },
+   {
+    "name": "soundify-reborn:block/fall/dirt5",
+    "volume": 0.5
+   }
+  ]
+ },
+ "leaves_fall": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/fall/leaves1",
+    "volume": 0.5
+   },
+   {
+    "name": "soundify-reborn:block/fall/leaves2",
+    "volume": 0.5
+   }
+  ]
+ },
+ "sand_fall": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/fall/sand1",
+    "volume": 0.5
+   },
+   {
+    "name": "soundify-reborn:block/fall/sand2",
+    "volume": 0.5
+   }
+  ]
+ },
+ "stone_fall": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/fall/stone1",
+    "volume": 0.5
+   },
+   {
+    "name": "soundify-reborn:block/fall/stone2",
+    "volume": 0.5
+   },
+   {
+    "name": "soundify-reborn:block/fall/stone3",
+    "volume": 0.5
+   },
+   {
+    "name": "soundify-reborn:block/fall/stone4",
+    "volume": 0.5
+   },
+   {
+    "name": "soundify-reborn:block/fall/stone5",
+    "volume": 0.5
+   }
+  ]
+ },
+ "wood_fall": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/fall/wood1",
+    "volume": 0.5
+   },
+   {
+    "name": "soundify-reborn:block/fall/wood2",
+    "volume": 0.5
+   },
+   {
+    "name": "soundify-reborn:block/fall/wood3",
+    "volume": 0.5
+   },
+   {
+    "name": "soundify-reborn:block/fall/wood4",
+    "volume": 0.5
+   }
+  ]
+ },
+ "trident_thunder_extra": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/trident/electric1",
+    "volume": 0.3
+   },
+   {
+    "name": "soundify-reborn:item/trident/electric2",
+    "volume": 0.3
+   },
+   {
+    "name": "soundify-reborn:item/trident/electric3",
+    "volume": 0.3
+   },
+   {
+    "name": "soundify-reborn:item/trident/electric4",
+    "volume": 0.3
+   },
+   {
+    "name": "soundify-reborn:item/trident/electric5",
+    "volume": 0.3
+   },
+   {
+    "name": "soundify-reborn:item/trident/electric6",
+    "volume": 0.3
+   }
+  ]
+ },
+ "potion_open": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/potion/potion_open",
+    "volume": 0.75
+   }
+  ]
+ },
+ "sword_swing": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/sword/sword_swing1",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/sword/sword_swing2",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/sword/sword_swing3",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/sword/sword_swing4",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/sword/sword_swing5",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/sword/sword_swing6",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/sword/sword_swing7",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/sword/sword_swing8",
+    "volume": 0.7
+   }
+  ]
+ },
+ "wooden_sword_swing": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/sword/wooden_sweep1",
+    "volume": 1.0
+   },
+   {
+    "name": "soundify-reborn:item/sword/wooden_sweep2",
+    "volume": 1.0
+   },
+   {
+    "name": "soundify-reborn:item/sword/wooden_sweep3",
+    "volume": 1.0
+   },
+   {
+    "name": "soundify-reborn:item/sword/wooden_sweep4",
+    "volume": 1.0
+   },
+   {
+    "name": "soundify-reborn:item/sword/wooden_sweep5",
+    "volume": 1.0
+   }
+  ]
+ },
+ "sword_impact": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/sword/sword_impact1",
+    "volume": 1.0
+   },
+   {
+    "name": "soundify-reborn:item/sword/sword_impact2",
+    "volume": 1.0
+   }
+  ]
+ },
+ "axe_impact": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/axe/axe_impact1",
+    "volume": 5.0
+   },
+   {
+    "name": "soundify-reborn:item/axe/axe_impact2",
+    "volume": 5.0
+   },
+   {
+    "name": "soundify-reborn:item/axe/axe_impact3",
+    "volume": 5.0
+   },
+   {
+    "name": "soundify-reborn:item/axe/axe_impact4",
+    "volume": 5.0
+   },
+   {
+    "name": "soundify-reborn:item/axe/axe_impact5",
+    "volume": 5.0
+   }
+  ]
+ },
+ "axe_swing": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/axe/axe_swing1",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/axe/axe_swing2",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/axe/axe_swing3",
+    "volume": 0.7
+   }
+  ]
+ },
+ "axe_heavy_swing": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/axe/axe_heavy_swing1",
+    "volume": 0.8
+   },
+   {
+    "name": "soundify-reborn:item/axe/axe_heavy_swing2",
+    "volume": 0.8
+   },
+   {
+    "name": "soundify-reborn:item/axe/axe_heavy_swing3",
+    "volume": 0.8
+   }
+  ]
+ },
+ "tool_swing": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/tools/tool_swing1",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/tools/tool_swing2",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/tools/tool_swing3",
+    "volume": 0.7
+   }
+  ]
+ },
+ "tool_impact": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/tools/tool_impact1",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/tools/tool_impact2",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/tools/tool_impact3",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/tools/tool_impact4",
+    "volume": 0.7
+   }
+  ]
+ },
+ "stick_swing": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/interact/stick_swing1"
+   },
+   {
+    "name": "soundify-reborn:bedwars/interact/stick_swing2"
+   },
+   {
+    "name": "soundify-reborn:bedwars/interact/stick_swing3"
+   }
+  ]
+ },
+ "extra_crit": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/interact/crit1",
+    "volume": 0.6
+   },
+   {
+    "name": "soundify-reborn:player/interact/crit2",
+    "volume": 0.6
+   },
+   {
+    "name": "soundify-reborn:player/interact/crit3",
+    "volume": 0.6
+   }
+  ]
+ },
+ "kill": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/interact/kill1",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:player/interact/kill2",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:player/interact/kill3",
+    "volume": 0.7
+   }
+  ]
+ },
+ "killstreak_1": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/interact/kill_streak1",
+    "volume": 0.8
+   }
+  ]
+ },
+ "killstreak_2": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/interact/kill_streak2",
+    "volume": 0.85
+   }
+  ]
+ },
+ "killstreak_3": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/interact/kill_streak3",
+    "volume": 0.9
+   }
+  ]
+ },
+ "killstreak_4": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/interact/kill_streak4",
+    "volume": 0.95
+   }
+  ]
+ },
+ "killstreak_5": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/interact/kill_streak5",
+    "volume": 1.0
+   }
+  ]
+ },
+ "mace_kill": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/interact/mace_kill1",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:player/interact/mace_kill2",
+    "volume": 0.7
+   }
+  ]
+ },
+ "entity_explosion_death": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/interact/explode1"
+   },
+   {
+    "name": "soundify-reborn:player/interact/explode2"
+   },
+   {
+    "name": "soundify-reborn:player/interact/explode3"
+   },
+   {
+    "name": "soundify-reborn:player/interact/explode4"
+   },
+   {
+    "name": "soundify-reborn:player/interact/explode5"
+   }
+  ]
+ },
+ "player_kill": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/interact/player_killed1"
+   },
+   {
+    "name": "soundify-reborn:player/interact/player_killed2"
+   },
+   {
+    "name": "soundify-reborn:player/interact/player_killed3"
+   },
+   {
+    "name": "soundify-reborn:player/interact/player_killed4"
+   },
+   {
+    "name": "soundify-reborn:player/interact/player_killed5"
+   },
+   {
+    "name": "soundify-reborn:player/interact/player_killed6"
+   },
+   {
+    "name": "soundify-reborn:player/interact/player_killed7"
+   },
+   {
+    "name": "soundify-reborn:player/interact/player_killed8"
+   },
+   {
+    "name": "soundify-reborn:player/interact/player_killed9"
+   },
+   {
+    "name": "soundify-reborn:player/interact/player_killed10"
+   }
+  ]
+ },
+ "fireball_spawn": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/fireball/fireball_spawn1"
+   },
+   {
+    "name": "soundify-reborn:item/fireball/fireball_spawn2"
+   },
+   {
+    "name": "soundify-reborn:item/fireball/fireball_spawn3"
+   },
+   {
+    "name": "soundify-reborn:item/fireball/fireball_spawn4"
+   },
+   {
+    "name": "soundify-reborn:item/fireball/fireball_spawn5"
+   },
+   {
+    "name": "soundify-reborn:item/fireball/fireball_spawn6"
+   }
+  ]
+ },
+ "firework_use": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/fireworks/firework_use1",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:item/fireworks/firework_use2",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:item/fireworks/firework_use3",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:item/fireworks/firework_use4",
+    "volume": 2.0
+   }
+  ]
+ },
+ "drop_item": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/interact/drop_item"
+   }
+  ]
+ },
+ "swap_hand": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/interact/swap_hand1",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:player/interact/swap_hand2",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:player/interact/swap_hand3",
+    "volume": 2.0
+   }
+  ]
+ },
+ "sword_select": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/sword/sword_select1",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/sword/sword_select2",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/sword/sword_select3",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/sword/sword_select4",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/sword/sword_select5",
+    "volume": 0.7
+   }
+  ]
+ },
+ "default_select": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/default/hotbar_select1"
+   },
+   {
+    "name": "soundify-reborn:item/default/hotbar_select2"
+   },
+   {
+    "name": "soundify-reborn:item/default/hotbar_select3"
+   },
+   {
+    "name": "soundify-reborn:item/default/hotbar_select4"
+   },
+   {
+    "name": "soundify-reborn:item/default/hotbar_select5"
+   }
+  ]
+ },
+ "yes": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/interact/yes1"
+   },
+   {
+    "name": "soundify-reborn:bedwars/interact/yes2"
+   },
+   {
+    "name": "soundify-reborn:bedwars/interact/yes3"
+   }
+  ]
+ },
+ "no": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/interact/no",
+    "volume": 0.6
+   }
+  ]
+ },
+ "hold_item": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/container/interact/inventory_hold1",
+    "volume": 1.0
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/inventory_hold2",
+    "volume": 1.0
+   }
+  ]
+ },
+ "tab_click": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/container/interact/tab_click"
+   }
+  ]
+ },
+ "swap_slot": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/container/interact/swap1"
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/swap2"
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/swap3"
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/swap4"
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/swap5"
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/swap6"
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/swap7"
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/swap8"
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/swap9"
+   }
+  ]
+ },
+ "anvil_open": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/container/anvil_open1",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:gui/container/anvil_open2",
+    "volume": 3.0
+   }
+  ]
+ },
+ "brewing_stand_open": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/container/brewing_stand_open1"
+   },
+   {
+    "name": "soundify-reborn:gui/container/brewing_stand_open2"
+   },
+   {
+    "name": "soundify-reborn:gui/container/brewing_stand_open3"
+   }
+  ]
+ },
+ "grindstone_open": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/container/grindstone_open1",
+    "volume": 0.6
+   },
+   {
+    "name": "soundify-reborn:gui/container/grindstone_open2",
+    "volume": 0.6
+   },
+   {
+    "name": "soundify-reborn:gui/container/grindstone_open3",
+    "volume": 0.6
+   },
+   {
+    "name": "soundify-reborn:gui/container/grindstone_open4",
+    "volume": 0.6
+   },
+   {
+    "name": "soundify-reborn:gui/container/grindstone_open5",
+    "volume": 0.6
+   }
+  ]
+ },
+ "ender_chest_open": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/container/ender_chest_open1",
+    "volume": 0.65
+   },
+   {
+    "name": "soundify-reborn:gui/container/ender_chest_open2",
+    "volume": 0.65
+   }
+  ]
+ },
+ "lectern_open": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/container/lectern_open",
+    "volume": 0.8
+   }
+  ]
+ },
+ "smithing_table_open": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/container/smithing_table_open",
+    "volume": 1.3
+   }
+  ]
+ },
+ "place_inventory_slot": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/container/interact/place_inventory_slot1",
+    "volume": 0.8
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/place_inventory_slot2",
+    "volume": 0.8
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/place_inventory_slot3",
+    "volume": 0.8
+   }
+  ]
+ },
+ "clock_select": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/clock/clock_select"
+   }
+  ]
+ },
+ "compass_select": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/compass/compass_select"
+   }
+  ]
+ },
+ "compass_use": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/compass/compass_use"
+   }
+  ]
+ },
+ "water_select": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/bucket/water_select1",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/bucket/water_select2",
+    "volume": 1.0
+   }
+  ]
+ },
+ "water_breathing": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:effects/water_breathing"
+   }
+  ]
+ },
+ "water_crawl": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/movement/water_crawl1",
+    "volume": 0.6
+   },
+   {
+    "name": "soundify-reborn:player/movement/water_crawl2",
+    "volume": 0.6
+   },
+   {
+    "name": "soundify-reborn:player/movement/water_crawl3",
+    "volume": 0.6
+   },
+   {
+    "name": "soundify-reborn:player/movement/water_crawl4",
+    "volume": 0.6
+   }
+  ]
+ },
+ "shear_select": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/shear/shear_select"
+   }
+  ]
+ },
+ "pearl_break": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/pearl/pearl_break1",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/pearl/pearl_break2",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/pearl/pearl_break3",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/pearl/pearl_break4",
+    "volume": 0.7
+   }
+  ]
+ },
+ "pearl_select": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/pearl/pearl_select"
+   }
+  ]
+ },
+ "fireball_select": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/fireball/fireball_select1",
+    "volume": 0.6
+   },
+   {
+    "name": "soundify-reborn:item/fireball/fireball_select2",
+    "volume": 6.0
+   }
+  ]
+ },
+ "flint_select": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/flint/flint_select"
+   }
+  ]
+ },
+ "spyglass_select": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/spyglass/spyglass_select"
+   }
+  ]
+ },
+ "brush_select": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/brush/brush_select"
+   }
+  ]
+ },
+ "elytra_select": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/elytra/elytra_select1"
+   },
+   {
+    "name": "soundify-reborn:item/elytra/elytra_select2"
+   },
+   {
+    "name": "soundify-reborn:item/elytra/elytra_select3"
+   }
+  ]
+ },
+ "elytra_use": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/elytra/use1",
+    "volume": 0.3
+   },
+   {
+    "name": "soundify-reborn:item/elytra/use2",
+    "volume": 0.3
+   },
+   {
+    "name": "soundify-reborn:item/elytra/use3",
+    "volume": 0.3
+   }
+  ]
+ },
+ "bow_select": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/bow/bow_select1"
+   },
+   {
+    "name": "soundify-reborn:item/bow/bow_select2"
+   },
+   {
+    "name": "soundify-reborn:item/bow/bow_select3"
+   }
+  ]
+ },
+ "fishing_hook_entity": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/fishing_rod/fishing_hook",
+    "volume": 0.6
+   }
+  ]
+ },
+ "fishing_reel_entity": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/fishing_rod/fishing_reel_entity1"
+   },
+   {
+    "name": "soundify-reborn:item/fishing_rod/fishing_reel_entity2"
+   }
+  ]
+ },
+ "fishing_rod_select": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/fishing_rod/fishing_rod_select",
+    "volume": 1.0
+   }
+  ]
+ },
+ "potion_select": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/potion/potion_select1"
+   },
+   {
+    "name": "soundify-reborn:item/potion/potion_select2"
+   },
+   {
+    "name": "soundify-reborn:item/potion/potion_select3"
+   },
+   {
+    "name": "soundify-reborn:item/potion/potion_select4"
+   }
+  ]
+ },
+ "snowball_throw": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/throwables/snowball_throw1",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:item/throwables/snowball_throw2",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:item/throwables/snowball_throw3",
+    "volume": 2.0
+   }
+  ]
+ },
+ "egg_throw": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/throwables/egg_throw",
+    "volume": 1.5
+   }
+  ]
+ },
+ "xp_bottle_throw": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/throwables/xp_bottle_throw",
+    "volume": 1.2
+   }
+  ]
+ },
+ "splash_potion_throw": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/throwables/throw_splashpotion"
+   }
+  ]
+ },
+ "lingering_potion_throw": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/throwables/throw_lingeringpotion1"
+   },
+   {
+    "name": "soundify-reborn:item/throwables/throw_lingeringpotion2"
+   }
+  ]
+ },
+ "wind_charge_throw": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/throwables/wind_charge_throw1",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/throwables/wind_charge_throw2",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/throwables/wind_charge_throw3",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/throwables/wind_charge_throw4",
+    "volume": 0.7
+   }
+  ]
+ },
+ "wooden_tool_select": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/tools/wooden_tool_select"
+   }
+  ]
+ },
+ "metal_tool_select": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/tools/metal_tool_select1"
+   },
+   {
+    "name": "soundify-reborn:item/tools/metal_tool_select2"
+   },
+   {
+    "name": "soundify-reborn:item/tools/metal_tool_select3"
+   },
+   {
+    "name": "soundify-reborn:item/tools/metal_tool_select4"
+   }
+  ]
+ },
+ "paper_select": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/paper/paper_select1"
+   },
+   {
+    "name": "soundify-reborn:item/paper/paper_select2"
+   },
+   {
+    "name": "soundify-reborn:item/paper/paper_select3"
+   }
+  ]
+ },
+ "redstone_select": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/redstone/redstone_select1"
+   },
+   {
+    "name": "soundify-reborn:item/redstone/redstone_select2"
+   }
+  ]
+ },
+ "lever_select": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/lever/lever_select"
+   }
+  ]
+ },
+ "spear_select": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/spear/spear_select1",
+    "volume": 0.8
+   },
+   {
+    "name": "soundify-reborn:item/spear/spear_select2",
+    "volume": 0.8
+   }
+  ]
+ },
+ "spear_end": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/spear/spear_end"
+   }
+  ]
+ },
+ "spear_kill": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/spear/spear_kill1",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/spear/spear_kill2",
+    "volume": 0.7
+   }
+  ]
+ },
+ "mace_select": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/mace/mace_select1",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/mace/mace_select2",
+    "volume": 0.7
+   }
+  ]
+ },
+ "mace_attack": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/mace/mace_attack1"
+   },
+   {
+    "name": "soundify-reborn:item/mace/mace_attack2"
+   },
+   {
+    "name": "soundify-reborn:item/mace/mace_attack3"
+   },
+   {
+    "name": "soundify-reborn:item/mace/mace_attack4"
+   },
+   {
+    "name": "soundify-reborn:item/mace/mace_attack5"
+   }
+  ]
+ },
+ "mace_swing": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/mace/mace_swing1",
+    "volume": 0.5
+   },
+   {
+    "name": "soundify-reborn:item/mace/mace_swing2",
+    "volume": 0.5
+   },
+   {
+    "name": "soundify-reborn:item/mace/mace_swing3",
+    "volume": 0.5
+   }
+  ]
+ },
+ "mace_impact": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/mace/mace_impact1",
+    "volume": 1.0
+   },
+   {
+    "name": "soundify-reborn:item/mace/mace_impact2",
+    "volume": 1.0
+   },
+   {
+    "name": "soundify-reborn:item/mace/mace_impact3",
+    "volume": 1.0
+   },
+   {
+    "name": "soundify-reborn:item/mace/mace_impact4",
+    "volume": 1.0
+   },
+   {
+    "name": "soundify-reborn:item/mace/mace_impact5",
+    "volume": 1.0
+   },
+   {
+    "name": "soundify-reborn:item/mace/mace_impact6",
+    "volume": 1.0
+   },
+   {
+    "name": "soundify-reborn:item/mace/mace_impact7",
+    "volume": 1.0
+   },
+   {
+    "name": "soundify-reborn:item/mace/mace_impact8",
+    "volume": 1.0
+   }
+  ]
+ },
+ "mace_wind_burst": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/mace/mace_wind_burst"
+   }
+  ]
+ },
+ "mace_windup": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/mace/mace_windup1",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/mace/mace_windup2",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/mace/mace_windup3",
+    "volume": 0.7
+   }
+  ]
+ },
+ "type": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/type/key_01",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_02",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_03",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_04",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_05",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_06",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_07",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_08",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_09",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_10",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_11",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_12",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_13",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_14",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_15",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_16",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_17",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_18",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_19",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_20",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_21",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_22",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_23",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_24",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_25",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_26",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_27",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_28",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_29",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_30",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_31",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_32",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_33",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_34",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_35",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_36",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_37",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_38",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_39",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/type/key_40",
+    "volume": 2.0
+   }
+  ]
+ },
+ "backtype": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/type/back1",
+    "volume": 0.55
+   },
+   {
+    "name": "soundify-reborn:gui/type/back2",
+    "volume": 0.55
+   },
+   {
+    "name": "soundify-reborn:gui/type/back3",
+    "volume": 0.55
+   },
+   {
+    "name": "soundify-reborn:gui/type/back4",
+    "volume": 0.55
+   },
+   {
+    "name": "soundify-reborn:gui/type/back5",
+    "volume": 0.55
+   },
+   {
+    "name": "soundify-reborn:gui/type/back6",
+    "volume": 0.55
+   }
+  ]
+ },
+ "chatopen": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/hud/chatopen",
+    "volume": 0.7
+   }
+  ]
+ },
+ "chatclose": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/hud/chatclose",
+    "volume": 0.7
+   }
+  ]
+ },
+ "inventory_open": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/container/inventory_open"
+   }
+  ]
+ },
+ "inventory_close": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/container/inventory_close"
+   }
+  ]
+ },
+ "enchanting_table_open": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/container/enchanting_table_open",
+    "volume": 0.6
+   }
+  ]
+ },
+ "loom_open": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/container/loom_open1",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/container/loom_open2",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:gui/container/loom_open3",
+    "volume": 2.0
+   }
+  ]
+ },
+ "oak_log_break": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/oak_log/break1"
+   },
+   {
+    "name": "soundify-reborn:block/oak_log/break2"
+   },
+   {
+    "name": "soundify-reborn:block/oak_log/break3"
+   },
+   {
+    "name": "soundify-reborn:block/oak_log/break4"
+   }
+  ]
+ },
+ "oak_log_step": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/oak_log/step1"
+   },
+   {
+    "name": "soundify-reborn:block/oak_log/step2"
+   },
+   {
+    "name": "soundify-reborn:block/oak_log/step3"
+   },
+   {
+    "name": "soundify-reborn:block/oak_log/step4"
+   },
+   {
+    "name": "soundify-reborn:block/oak_log/step5"
+   },
+   {
+    "name": "soundify-reborn:block/oak_log/step6"
+   }
+  ]
+ },
+ "bookshelf_place": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/bookshelf/place1"
+   },
+   {
+    "name": "soundify-reborn:block/bookshelf/place2"
+   },
+   {
+    "name": "soundify-reborn:block/bookshelf/place3"
+   }
+  ]
+ },
+ "bookshelf_step": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/bookshelf/step1"
+   },
+   {
+    "name": "soundify-reborn:block/bookshelf/step2"
+   },
+   {
+    "name": "soundify-reborn:block/bookshelf/step3"
+   },
+   {
+    "name": "soundify-reborn:block/bookshelf/step4"
+   },
+   {
+    "name": "soundify-reborn:block/bookshelf/step5"
+   },
+   {
+    "name": "soundify-reborn:block/bookshelf/step6"
+   },
+   {
+    "name": "soundify-reborn:block/bookshelf/step7"
+   },
+   {
+    "name": "soundify-reborn:block/bookshelf/step8"
+   }
+  ]
+ },
+ "chest_place": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/chest/place1"
+   },
+   {
+    "name": "soundify-reborn:block/chest/place2"
+   },
+   {
+    "name": "soundify-reborn:block/chest/place3"
+   }
+  ]
+ },
+ "chest_step": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/chest/step1",
+    "volume": 6.0
+   },
+   {
+    "name": "soundify-reborn:block/chest/step2",
+    "volume": 6.0
+   },
+   {
+    "name": "soundify-reborn:block/chest/step3",
+    "volume": 6.0
+   },
+   {
+    "name": "soundify-reborn:block/chest/step4",
+    "volume": 6.0
+   },
+   {
+    "name": "soundify-reborn:block/chest/step5",
+    "volume": 6.0
+   },
+   {
+    "name": "soundify-reborn:block/chest/step6",
+    "volume": 6.0
+   },
+   {
+    "name": "soundify-reborn:block/chest/step7",
+    "volume": 6.0
+   }
+  ]
+ },
+ "clay_step": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/clay/step1",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/clay/step2",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/clay/step3",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/clay/step4",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/clay/step5",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/clay/step6",
+    "volume": 3.0
+   }
+  ]
+ },
+ "spruce_log_break": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/spruce_log/break1"
+   },
+   {
+    "name": "soundify-reborn:block/spruce_log/break2"
+   },
+   {
+    "name": "soundify-reborn:block/spruce_log/break3"
+   },
+   {
+    "name": "soundify-reborn:block/spruce_log/break4"
+   },
+   {
+    "name": "soundify-reborn:block/spruce_log/break5"
+   }
+  ]
+ },
+ "spruce_log_step": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/spruce_log/step1"
+   },
+   {
+    "name": "soundify-reborn:block/spruce_log/step2"
+   },
+   {
+    "name": "soundify-reborn:block/spruce_log/step3"
+   },
+   {
+    "name": "soundify-reborn:block/spruce_log/step4"
+   },
+   {
+    "name": "soundify-reborn:block/spruce_log/step5"
+   },
+   {
+    "name": "soundify-reborn:block/spruce_log/step6"
+   }
+  ]
+ },
+ "acacia_log_break": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/acacia_log/break1"
+   },
+   {
+    "name": "soundify-reborn:block/acacia_log/break2"
+   },
+   {
+    "name": "soundify-reborn:block/acacia_log/break3"
+   },
+   {
+    "name": "soundify-reborn:block/acacia_log/break4"
+   },
+   {
+    "name": "soundify-reborn:block/acacia_log/break5"
+   }
+  ]
+ },
+ "acacia_log_dig": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/acacia_log/dig1"
+   },
+   {
+    "name": "soundify-reborn:block/acacia_log/dig2"
+   },
+   {
+    "name": "soundify-reborn:block/acacia_log/dig3"
+   },
+   {
+    "name": "soundify-reborn:block/acacia_log/dig4"
+   },
+   {
+    "name": "soundify-reborn:block/acacia_log/dig5"
+   },
+   {
+    "name": "soundify-reborn:block/acacia_log/dig6"
+   }
+  ]
+ },
+ "acacia_log_step": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/acacia_log/step1"
+   },
+   {
+    "name": "soundify-reborn:block/acacia_log/step2"
+   },
+   {
+    "name": "soundify-reborn:block/acacia_log/step3"
+   },
+   {
+    "name": "soundify-reborn:block/acacia_log/step4"
+   },
+   {
+    "name": "soundify-reborn:block/acacia_log/step5"
+   },
+   {
+    "name": "soundify-reborn:block/acacia_log/step6"
+   }
+  ]
+ },
+ "hay_block_break": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/hay_block/break1"
+   },
+   {
+    "name": "soundify-reborn:block/hay_block/break2"
+   },
+   {
+    "name": "soundify-reborn:block/hay_block/break3"
+   }
+  ]
+ },
+ "hay_block_place": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/hay_block/place1",
+    "volume": 0.6
+   },
+   {
+    "name": "soundify-reborn:block/hay_block/place2",
+    "volume": 0.6
+   }
+  ]
+ },
+ "hay_block_step": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/hay_block/step1"
+   },
+   {
+    "name": "soundify-reborn:block/hay_block/step2"
+   },
+   {
+    "name": "soundify-reborn:block/hay_block/step3"
+   },
+   {
+    "name": "soundify-reborn:block/hay_block/step4"
+   },
+   {
+    "name": "soundify-reborn:block/hay_block/step5"
+   },
+   {
+    "name": "soundify-reborn:block/hay_block/step6"
+   },
+   {
+    "name": "soundify-reborn:block/hay_block/step7"
+   }
+  ]
+ },
+ "ice_break": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/ice/break1"
+   },
+   {
+    "name": "soundify-reborn:block/ice/break2"
+   },
+   {
+    "name": "soundify-reborn:block/ice/break3"
+   }
+  ]
+ },
+ "ice_place": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/ice/place1"
+   },
+   {
+    "name": "soundify-reborn:block/ice/place2"
+   },
+   {
+    "name": "soundify-reborn:block/ice/place3"
+   },
+   {
+    "name": "soundify-reborn:block/ice/place4"
+   },
+   {
+    "name": "soundify-reborn:block/ice/place5"
+   },
+   {
+    "name": "soundify-reborn:block/ice/place6"
+   }
+  ]
+ },
+ "ice_step": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/ice/step1"
+   },
+   {
+    "name": "soundify-reborn:block/ice/step2"
+   },
+   {
+    "name": "soundify-reborn:block/ice/step3"
+   },
+   {
+    "name": "soundify-reborn:block/ice/step4"
+   },
+   {
+    "name": "soundify-reborn:block/ice/step5"
+   },
+   {
+    "name": "soundify-reborn:block/ice/step6"
+   },
+   {
+    "name": "soundify-reborn:block/ice/step7"
+   },
+   {
+    "name": "soundify-reborn:block/ice/step8"
+   },
+   {
+    "name": "soundify-reborn:block/ice/step9"
+   },
+   {
+    "name": "soundify-reborn:block/ice/step10"
+   },
+   {
+    "name": "soundify-reborn:block/ice/step11"
+   }
+  ]
+ },
+ "packed_ice_break": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/packed_ice/break1"
+   },
+   {
+    "name": "soundify-reborn:block/packed_ice/break2"
+   },
+   {
+    "name": "soundify-reborn:block/packed_ice/break3"
+   }
+  ]
+ },
+ "packed_ice_place": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/packed_ice/place1"
+   },
+   {
+    "name": "soundify-reborn:block/packed_ice/place2"
+   },
+   {
+    "name": "soundify-reborn:block/packed_ice/place3"
+   },
+   {
+    "name": "soundify-reborn:block/packed_ice/place4"
+   }
+  ]
+ },
+ "packed_ice_step": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/packed_ice/step2"
+   },
+   {
+    "name": "soundify-reborn:block/packed_ice/step3"
+   },
+   {
+    "name": "soundify-reborn:block/packed_ice/step4"
+   },
+   {
+    "name": "soundify-reborn:block/packed_ice/step5"
+   }
+  ]
+ },
+ "mud_step": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/mud/mud_walk1",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/mud/mud_walk2",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/mud/mud_walk3",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/mud/mud_walk4",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/mud/mud_walk5",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/mud/mud_walk6",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/mud/mud_walk7",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/mud/mud_walk8",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/mud/mud_walk9",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/mud/mud_walk10",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/mud/mud_walk11",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/mud/mud_walk12",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/mud/mud_walk13",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/mud/mud_walk14",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/mud/mud_walk15",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/mud/mud_walk16",
+    "volume": 3.0
+   }
+  ]
+ },
+ "concrete_walk": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/concrete/concrete_walk1",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/concrete/concrete_walk2",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/concrete/concrete_walk3",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/concrete/concrete_walk4",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/concrete/concrete_walk5",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/concrete/concrete_walk6",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/concrete/concrete_walk7",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/concrete/concrete_walk8",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/concrete/concrete_walk9",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/concrete/concrete_walk10",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/concrete/concrete_walk11",
+    "volume": 3.0
+   }
+  ]
+ },
+ "concrete_run": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/concrete/concrete_run1",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/concrete/concrete_run2",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/concrete/concrete_run3",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/concrete/concrete_run4",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/concrete/concrete_run5",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/concrete/concrete_run6",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/concrete/concrete_run7",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/concrete/concrete_run8",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/concrete/concrete_run9",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/concrete/concrete_run10",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/concrete/concrete_run11",
+    "volume": 3.0
+   }
+  ]
+ },
+ "moss_step": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/moss/moss_step1",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/moss/moss_step2",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/moss/moss_step3",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/moss/moss_step4",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/moss/moss_step5",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/moss/moss_step6",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/moss/moss_step7",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/moss/moss_step8",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/moss/moss_step9",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/moss/moss_step10",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/moss/moss_step11",
+    "volume": 3.0
+   }
+  ]
+ },
+ "leaves_through": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/leaves/leaves_through1",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/leaves/leaves_through2",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/leaves/leaves_through3",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/leaves/leaves_through4",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/leaves/leaves_through5",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/leaves/leaves_through6",
+    "volume": 3.0
+   },
+   {
+    "name": "soundify-reborn:block/leaves/leaves_through7",
+    "volume": 3.0
+   }
+  ]
+ },
+ "craft_denied": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/container/interact/reject",
+    "volume": 0.3
+   }
+  ]
+ },
+ "reject": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/container/interact/reject",
+    "volume": 0.45
+   }
+  ]
+ },
+ "accept": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/container/interact/accept",
+    "volume": 0.4
+   }
+  ]
+ },
+ "tab_open": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/hud/tab"
+   }
+  ]
+ },
+ "button_hover": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/hud/button_hover",
+    "volume": 0.2
+   }
+  ]
+ },
+ "advancement": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/interact/advancement",
+    "volume": 0.6
+   }
+  ]
+ },
+ "levelup": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/status/levelup"
+   }
+  ]
+ },
+ "player_died": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/event/player_died",
+    "volume": 1.5
+   }
+  ]
+ },
+ "speed": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:effects/speed",
+    "volume": 1
+   }
+  ]
+ },
+ "player_jumpboost": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/movement/player_jumpboost"
+   }
+  ]
+ },
+ "leaping": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:effects/leaping",
+    "volume": 0.65
+   }
+  ]
+ },
+ "slow_falling": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:effects/slowfalling",
+    "volume": 0.6
+   }
+  ]
+ },
+ "poison": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:effects/poison1",
+    "volume": 2.0
+   },
+   {
+    "name": "soundify-reborn:effects/poison2",
+    "volume": 2.0
+   }
+  ]
+ },
+ "hunger": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:effects/hunger"
+   }
+  ]
+ },
+ "weakness": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:effects/weakness1"
+   },
+   {
+    "name": "soundify-reborn:effects/weakness2"
+   }
+  ]
+ },
+ "slowness": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:effects/slowness",
+    "volume": 1.0
+   }
+  ]
+ },
+ "mining_fatigue": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:effects/mining_fatigue"
+   }
+  ]
+ },
+ "invisibility": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:effects/invisibility"
+   }
+  ]
+ },
+ "absorption": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:effects/absorption"
+   }
+  ]
+ },
+ "regen": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:effects/regen"
+   }
+  ]
+ },
+ "resistance": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:effects/resistance",
+    "volume": 0.7
+   }
+  ]
+ },
+ "strength": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:effects/strength"
+   }
+  ]
+ },
+ "fire_resistance": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:effects/fire_resistance"
+   }
+  ]
+ },
+ "nightvision": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:effects/nightvision",
+    "volume": 1.75
+   }
+  ]
+ },
+ "shield_ready": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/shield/shield_ready"
+   }
+  ]
+ },
+ "shield_select": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/shield/shield_select"
+   }
+  ]
+ },
+ "deflect_entity": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/interact/deflect1"
+   },
+   {
+    "name": "soundify-reborn:player/interact/deflect2"
+   },
+   {
+    "name": "soundify-reborn:player/interact/deflect3"
+   }
+  ]
+ },
+ "deflect_weapon": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/interact/weapon_deflect1"
+   },
+   {
+    "name": "soundify-reborn:player/interact/weapon_deflect2"
+   },
+   {
+    "name": "soundify-reborn:player/interact/weapon_deflect3"
+   }
+  ]
+ },
+ "metal_dig": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:block/metal/metal_dig1"
+   },
+   {
+    "name": "soundify-reborn:block/metal/metal_dig2"
+   }
+  ]
+ },
+ "lunge_attack": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/spear/lunge1"
+   },
+   {
+    "name": "soundify-reborn:item/spear/lunge2"
+   },
+   {
+    "name": "soundify-reborn:item/spear/lunge3"
+   },
+   {
+    "name": "soundify-reborn:item/spear/lunge4"
+   },
+   {
+    "name": "soundify-reborn:item/spear/lunge5"
+   },
+   {
+    "name": "soundify-reborn:item/spear/lunge6"
+   }
+  ]
+ },
+ "trident_return": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/trident/trident_return"
+   }
+  ]
+ },
+ "trident_throw": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/throwables/trident_throw1",
+    "volume": 0.75
+   },
+   {
+    "name": "soundify-reborn:item/throwables/trident_throw2",
+    "volume": 0.75
+   },
+   {
+    "name": "soundify-reborn:item/throwables/trident_throw3",
+    "volume": 0.75
+   }
+  ]
+ },
+ "underwater_trident_throw": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/throwables/underwater_trident_throw1",
+    "volume": 1.0
+   },
+   {
+    "name": "soundify-reborn:item/throwables/underwater_trident_throw2",
+    "volume": 1.0
+   },
+   {
+    "name": "soundify-reborn:item/throwables/underwater_trident_throw3",
+    "volume": 1.0
+   },
+   {
+    "name": "soundify-reborn:item/throwables/underwater_trident_throw4",
+    "volume": 1.0
+   }
+  ]
+ },
+ "trident_select": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/trident/trident_select1",
+    "volume": 0.6
+   },
+   {
+    "name": "soundify-reborn:item/trident/trident_select2",
+    "volume": 0.6
+   },
+   {
+    "name": "soundify-reborn:item/trident/trident_select3",
+    "volume": 0.6
+   },
+   {
+    "name": "soundify-reborn:item/trident/trident_select4",
+    "volume": 0.6
+   },
+   {
+    "name": "soundify-reborn:item/trident/trident_select5",
+    "volume": 0.6
+   }
+  ]
+ },
+ "trident_impact": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/trident/trident_impact1",
+    "volume": 1.5
+   },
+   {
+    "name": "soundify-reborn:item/trident/trident_impact2",
+    "volume": 1.5
+   },
+   {
+    "name": "soundify-reborn:item/trident/trident_impact3",
+    "volume": 1.5
+   }
+  ]
+ },
+ "trident_swing": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/trident/trident_swing1",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/trident/trident_swing2",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/trident/trident_swing3",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/trident/trident_swing4",
+    "volume": 0.7
+   }
+  ]
+ },
+ "trident_use": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/trident/trident_use1"
+   },
+   {
+    "name": "soundify-reborn:item/trident/trident_use2"
+   },
+   {
+    "name": "soundify-reborn:item/trident/trident_use3"
+   },
+   {
+    "name": "soundify-reborn:item/trident/trident_use4"
+   },
+   {
+    "name": "soundify-reborn:item/trident/trident_use5"
+   }
+  ]
+ },
+ "riptide_use": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/trident/riptide_use"
+   }
+  ]
+ },
+ "bow_shoot": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/bow/bow_shoot1"
+   },
+   {
+    "name": "soundify-reborn:item/bow/bow_shoot2"
+   },
+   {
+    "name": "soundify-reborn:item/bow/bow_shoot3"
+   }
+  ]
+ },
+ "arrow_shoot_underwater": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/arrow/shoot_underwater1",
+    "volume": 3.5
+   },
+   {
+    "name": "soundify-reborn:item/arrow/shoot_underwater2",
+    "volume": 3.5
+   },
+   {
+    "name": "soundify-reborn:item/arrow/shoot_underwater3",
+    "volume": 3.5
+   },
+   {
+    "name": "soundify-reborn:item/arrow/shoot_underwater4",
+    "volume": 3.5
+   }
+  ]
+ },
+ "bow_power": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/bow/bow_power1",
+    "volume": 1.5
+   },
+   {
+    "name": "soundify-reborn:item/bow/bow_power2",
+    "volume": 1.5
+   }
+  ]
+ },
+ "bow_flame": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/bow/bow_flame1",
+    "volume": 1.5
+   },
+   {
+    "name": "soundify-reborn:item/bow/bow_flame2",
+    "volume": 1.5
+   }
+  ]
+ },
+ "arrow_hit": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/arrow/arrow_hit1",
+    "volume": 4.5
+   },
+   {
+    "name": "soundify-reborn:item/arrow/arrow_hit2",
+    "volume": 4.5
+   },
+   {
+    "name": "soundify-reborn:item/arrow/arrow_hit3",
+    "volume": 4.5
+   },
+   {
+    "name": "soundify-reborn:item/arrow/arrow_hit4",
+    "volume": 4.5
+   }
+  ]
+ },
+ "arrow_hit_player": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/arrow/arrow_hit_player",
+    "volume": 1.0
+   }
+  ]
+ },
+ "flame_hit": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/arrow/flame_hit1",
+    "volume": 0.8
+   },
+   {
+    "name": "soundify-reborn:item/arrow/flame_hit2",
+    "volume": 0.8
+   }
+  ]
+ },
+ "crossbow_select": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/crossbow/crossbow_select1"
+   },
+   {
+    "name": "soundify-reborn:item/crossbow/crossbow_select2"
+   }
+  ]
+ },
+ "crossbow_quick_charge": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/crossbow/quick_charge1",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/crossbow/quick_charge2",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/crossbow/quick_charge3",
+    "volume": 0.7
+   }
+  ]
+ },
+ "crossbow_piercing": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/crossbow/piercing1",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:item/crossbow/piercing2",
+    "volume": 0.7
+   }
+  ]
+ },
+ "crossbow_piercing_ready": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/crossbow/piercing_ready1",
+    "volume": 1.0
+   },
+   {
+    "name": "soundify-reborn:item/crossbow/piercing_ready2",
+    "volume": 1.0
+   }
+  ]
+ },
+ "crossbow_multishoot": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/crossbow/multishoot1",
+    "volume": 0.85
+   },
+   {
+    "name": "soundify-reborn:item/crossbow/multishoot2",
+    "volume": 0.85
+   }
+  ]
+ },
+ "firework_ready": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/crossbow/firework_ready1",
+    "volume": 0.5
+   },
+   {
+    "name": "soundify-reborn:item/crossbow/firework_ready2",
+    "volume": 0.5
+   }
+  ]
+ },
+ "firework_impact": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/crossbow/firework_impact1"
+   },
+   {
+    "name": "soundify-reborn:item/crossbow/firework_impact2"
+   },
+   {
+    "name": "soundify-reborn:item/crossbow/firework_impact3"
+   },
+   {
+    "name": "soundify-reborn:item/crossbow/firework_impact4"
+   }
+  ]
+ },
+ "sweep_attack": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/sword/sweep1",
+    "volume": 0.6
+   },
+   {
+    "name": "soundify-reborn:item/sword/sweep2",
+    "volume": 0.6
+   },
+   {
+    "name": "soundify-reborn:item/sword/sweep3",
+    "volume": 0.6
+   }
+  ]
+ },
+ "bow_pull": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/bow/bow_pull1",
+    "volume": 4.0
+   },
+   {
+    "name": "soundify-reborn:item/bow/bow_pull2",
+    "volume": 4.0
+   },
+   {
+    "name": "soundify-reborn:item/bow/bow_pull3",
+    "volume": 4.0
+   },
+   {
+    "name": "soundify-reborn:item/bow/bow_pull4",
+    "volume": 4.0
+   }
+  ]
+ },
+ "heartbeat": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/status/heartbeat",
+    "volume": 2.0
+   }
+  ]
+ },
+ "run": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/movement/run1"
+   },
+   {
+    "name": "soundify-reborn:player/movement/run2"
+   },
+   {
+    "name": "soundify-reborn:player/movement/run3"
+   },
+   {
+    "name": "soundify-reborn:player/movement/run4"
+   },
+   {
+    "name": "soundify-reborn:player/movement/run5"
+   },
+   {
+    "name": "soundify-reborn:player/movement/run6"
+   },
+   {
+    "name": "soundify-reborn:player/movement/run7"
+   }
+  ]
+ },
+ "creeper_boom": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:explode/creeper/creeper_boom1"
+   },
+   {
+    "name": "soundify-reborn:explode/creeper/creeper_boom2"
+   },
+   {
+    "name": "soundify-reborn:explode/creeper/creeper_boom3"
+   }
+  ]
+ },
+ "fireball_boom": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:explode/fireball/fireball_boom1"
+   },
+   {
+    "name": "soundify-reborn:explode/fireball/fireball_boom2"
+   },
+   {
+    "name": "soundify-reborn:explode/fireball/fireball_boom3"
+   },
+   {
+    "name": "soundify-reborn:explode/fireball/fireball_boom4"
+   }
+  ]
+ },
+ "crystal_boom": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:explode/crystal/crystal_boom1",
+    "volume": 0.2
+   },
+   {
+    "name": "soundify-reborn:explode/crystal/crystal_boom2",
+    "volume": 0.2
+   },
+   {
+    "name": "soundify-reborn:explode/crystal/crystal_boom3",
+    "volume": 0.2
+   },
+   {
+    "name": "soundify-reborn:explode/crystal/crystal_boom4",
+    "volume": 0.2
+   },
+   {
+    "name": "soundify-reborn:explode/crystal/crystal_boom5",
+    "volume": 0.2
+   },
+   {
+    "name": "soundify-reborn:explode/crystal/crystal_boom6",
+    "volume": 0.2
+   },
+   {
+    "name": "soundify-reborn:explode/crystal/crystal_boom7",
+    "volume": 0.2
+   }
+  ]
+ },
+ "anchor_boom": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:explode/respawn_anchor/anchor_boom1"
+   },
+   {
+    "name": "soundify-reborn:explode/respawn_anchor/anchor_boom2"
+   },
+   {
+    "name": "soundify-reborn:explode/respawn_anchor/anchor_boom3"
+   }
+  ]
+ },
+ "timer": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/interact/timer"
+   }
+  ]
+ },
+ "tower": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/interact/tower"
+   }
+  ]
+ },
+ "sneak": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/movement/sneak"
+   }
+  ]
+ },
+ "stand": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/movement/stand"
+   }
+  ]
+ },
+ "headshot": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/interact/headshot",
+    "volume": 1.0
+   }
+  ]
+ },
+ "arrow_kill": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/arrow/arrow_kill1",
+    "volume": 1.0
+   },
+   {
+    "name": "soundify-reborn:item/arrow/arrow_kill2",
+    "volume": 0.7
+   }
+  ]
+ },
+ "arrow_kill_player": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/arrow/arrow_kill_player",
+    "volume": 0.8
+   }
+  ]
+ },
+ "void": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/interact/void",
+    "volume": 2.1
+   }
+  ]
+ },
+ "call": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/interact/call",
+    "volume": 2.7
+   }
+  ]
+ },
+ "bed_dig": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/interact/bed_dig",
+    "volume": 0.6
+   }
+  ]
+ },
+ "bed_destroy": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/event/bed_destroy",
+    "volume": 2.0
+   }
+  ]
+ },
+ "victory": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/event/victory1",
+    "volume": 1.5
+   },
+   {
+    "name": "soundify-reborn:bedwars/event/victory2",
+    "volume": 1.5
+   }
+  ]
+ },
+ "defeat": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/event/defeat",
+    "volume": 1.35
+   }
+  ]
+ },
+ "deathmatch": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/event/deathmatch",
+    "volume": 2.0
+   }
+  ]
+ },
+ "spectate_player": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/interact/spectate_player"
+   }
+  ]
+ },
+ "revive": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/status/revive"
+   }
+  ]
+ },
+ "afk": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/event/afk"
+   }
+  ]
+ },
+ "egg_purchase": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/purchase/egg_purchase",
+    "volume": 2.0
+   }
+  ]
+ },
+ "dig_warning": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/interact/dig_warning",
+    "volume": 0.5
+   }
+  ]
+ },
+ "coin_recieve": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/event/coin_recieve",
+    "volume": 2.0
+   }
+  ]
+ },
+ "sharpness_upgrade": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/upgrade/sharpness_upgrade",
+    "volume": 1.0
+   }
+  ]
+ },
+ "trap_trigger": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/upgrade/trap_trigger1",
+    "volume": 1.0
+   },
+   {
+    "name": "soundify-reborn:bedwars/upgrade/trap_trigger2",
+    "volume": 1.0
+   }
+  ]
+ },
+ "armor_upgrade1": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/upgrade/armor_upgrade1",
+    "volume": 2.0
+   }
+  ]
+ },
+ "armor_upgrade2": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/upgrade/armor_upgrade2",
+    "volume": 2.0
+   }
+  ]
+ },
+ "armor_upgrade3": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/upgrade/armor_upgrade3",
+    "volume": 2.0
+   }
+  ]
+ },
+ "armor_upgrade4": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/upgrade/armor_upgrade4",
+    "volume": 2.0
+   }
+  ]
+ },
+ "mining_upgrade1": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/upgrade/mining_upgrade1"
+   }
+  ]
+ },
+ "mining_upgrade2": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/upgrade/mining_upgrade2"
+   }
+  ]
+ },
+ "heal_pool": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/upgrade/heal_pool1",
+    "volume": 2.5
+   },
+   {
+    "name": "soundify-reborn:bedwars/upgrade/heal_pool2",
+    "volume": 2.5
+   },
+   {
+    "name": "soundify-reborn:bedwars/upgrade/heal_pool3",
+    "volume": 2.5
+   }
+  ]
+ },
+ "dragon_buff": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/upgrade/dragon_buff"
+   }
+  ]
+ },
+ "rejoin": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/event/rejoin"
+   }
+  ]
+ },
+ "trap_alarm": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/upgrade/trap_alarm",
+    "volume": 1.0
+   }
+  ]
+ },
+ "trap_counter": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/upgrade/trap_counter",
+    "volume": 1.0
+   }
+  ]
+ },
+ "trap_alarm2": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/upgrade/trap_alarm2",
+    "volume": 1.0
+   }
+  ]
+ },
+ "trap_miner": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/upgrade/trap_miner",
+    "volume": 1.5
+   }
+  ]
+ },
+ "forge_upgrade1": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/upgrade/forge_upgrade1",
+    "volume": 1.7
+   }
+  ]
+ },
+ "forge_upgrade2": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/upgrade/forge_upgrade2",
+    "volume": 1.7
+   }
+  ]
+ },
+ "forge_upgrade3": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/upgrade/forge_upgrade3",
+    "volume": 1.7
+   }
+  ]
+ },
+ "spectate_map": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/interact/spectate_map"
+   }
+  ]
+ },
+ "disconnect": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/event/disconnect",
+    "volume": 0.5
+   }
+  ]
+ },
+ "you_eliminated": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/event/you_eliminated",
+    "volume": 0.6
+   }
+  ]
+ },
+ "team_eliminated": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/event/team_eliminated"
+   }
+  ]
+ },
+ "fight": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/event/fight",
+    "volume": 0.4
+   }
+  ]
+ },
+ "game_join": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/event/game_join",
+    "volume": 0.6
+   }
+  ]
+ },
+ "experience_received": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/event/experience_received",
+    "volume": 0.8
+   }
+  ]
+ },
+ "experience_earned": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/interact/experience_earned"
+   }
+  ]
+ },
+ "login": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/interact/login",
+    "volume": 0.5
+   }
+  ]
+ },
+ "claim": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/interact/claim",
+    "volume": 3.0
+   }
+  ]
+ },
+ "diamond_armor_buy": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/purchase/diamond_armor_buy",
+    "volume": 0.6
+   }
+  ]
+ },
+ "chain_armor_buy": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/purchase/chain_armor_buy",
+    "volume": 0.6
+   }
+  ]
+ },
+ "iron_armor_buy": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/purchase/iron_armor_buy",
+    "volume": 0.6
+   }
+  ]
+ },
+ "potion_purchase": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/purchase/potion_purchase",
+    "volume": 4.0
+   }
+  ]
+ },
+ "ender_pearl_purchase": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/purchase/ender_pearl_purchase",
+    "volume": 2.0
+   }
+  ]
+ },
+ "diamond_sword_purchase": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/purchase/diamond_sword_purchase",
+    "volume": 2.0
+   }
+  ]
+ },
+ "obsidian_purchase": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/purchase/obsidian_purchase",
+    "volume": 2.0
+   }
+  ]
+ },
+ "bow_emerald_purchase": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/purchase/bow_emerald_purchase",
+    "volume": 2.5
+   }
+  ]
+ },
+ "bow_gold_purchase": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/purchase/bow_gold_purchase",
+    "volume": 2.5
+   }
+  ]
+ },
+ "place_warning": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/interact/place_warning",
+    "volume": 0.5
+   }
+  ]
+ },
+ "error": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/interact/error",
+    "volume": 1.5
+   }
+  ]
+ },
+ "item_put": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/interact/item_put",
+    "volume": 0.5
+   }
+  ]
+ },
+ "game_event": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/event/game_event",
+    "volume": 2.0
+   }
+  ]
+ },
+ "team_select": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/interact/team_select",
+    "volume": 0.6
+   }
+  ]
+ },
+ "invisibility_disable": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/interact/invisibility_disable",
+    "volume": 10.0
+   }
+  ]
+ },
+ "creature_use": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:bedwars/purchase/creature_use",
+    "volume": 0.7
+   }
+  ]
+ },
+ "shield_use": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/shield/shield_use1"
+   },
+   {
+    "name": "soundify-reborn:item/shield/shield_use2"
+   },
+   {
+    "name": "soundify-reborn:item/shield/shield_use3"
+   }
+  ]
+ },
+ "world_join": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/interact/world_join"
+   }
+  ]
+ },
+ "config_open": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/hud/config_open",
+    "volume": 0.6
+   }
+  ]
+ },
+ "headhit": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:player/movement/headhit1",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:player/movement/headhit2",
+    "volume": 0.7
+   },
+   {
+    "name": "soundify-reborn:player/movement/headhit3",
+    "volume": 0.7
+   }
+  ]
+ },
+ "end_crystal_place": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/end_crystal/end_crystal_place1",
+    "volume": 1.0
+   },
+   {
+    "name": "soundify-reborn:item/end_crystal/end_crystal_place2",
+    "volume": 1.0
+   },
+   {
+    "name": "soundify-reborn:item/end_crystal/end_crystal_place3",
+    "volume": 1.0
+   },
+   {
+    "name": "soundify-reborn:item/end_crystal/end_crystal_place4",
+    "volume": 1.0
+   }
+  ]
+ },
+ "end_crystal_hit": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/end_crystal/end_crystal_hit1"
+   },
+   {
+    "name": "soundify-reborn:item/end_crystal/end_crystal_hit2"
+   }
+  ]
+ },
+ "end_crystal_select": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:item/end_crystal/end_crystal_select1"
+   },
+   {
+    "name": "soundify-reborn:item/end_crystal/end_crystal_select2"
+   },
+   {
+    "name": "soundify-reborn:item/end_crystal/end_crystal_select3"
+   }
+  ]
+ },
+ "inventory_split": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/container/interact/inventory_split"
+   }
+  ]
+ },
+ "inventory_merge": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/container/interact/inventory_merge1",
+    "volume": 1.0
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/inventory_merge2",
+    "volume": 1.0
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/inventory_merge3",
+    "volume": 1.0
+   }
+  ]
+ },
+ "inventory_transfer_in": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/container/interact/swap1"
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/swap2"
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/swap3"
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/swap4"
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/swap5"
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/swap6"
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/swap7"
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/swap8"
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/swap9"
+   }
+  ]
+ },
+ "inventory_transfer_out": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/container/interact/swap1"
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/swap2"
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/swap3"
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/swap4"
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/swap5"
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/swap6"
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/swap7"
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/swap8"
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/swap9"
+   }
+  ]
+ },
+ "inventory_distribute": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/container/interact/inventory_distribute1"
+   },
+   {
+    "name": "soundify-reborn:gui/container/interact/inventory_distribute2"
+   }
+  ]
+ },
+ "inventory_collect": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/container/interact/inventory_collect"
+   }
+  ]
+ },
+ "inventory_machine_take": {
+  "category": "player",
+  "sounds": [
+   {
+    "name": "soundify-reborn:gui/container/interact/inventory_machine_take"
+   }
+  ]
+ }
+}
