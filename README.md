@@ -19,7 +19,10 @@ Butuh JDK 8 dan Gradle 2.14 (ForgeGradle 2.1).
 Widget HUD (26): FPS, Ping, CPS, Coords, Clock, Game Time, Day, Uptime, Biome, Server, Combo, Kills,
 Sprint status, Held Item, Action Bar, Beds Broken, Bed Toast, Event Timer, Team Beds, Block Break,
 Keystrokes, Armor, Effects, Resources, Target HUD, Item Pickup.
-Efek: Auto Sprint, No Fire overlay, Damage Vignette, Camera Shake saat ledakan, Hit particles.
+Efek pukulan (menu: Hit FX / Hit Style): Anime, Pixel, Cartoon.
+Tema HUD (menu): Default / Liquid Glass.
+Target HUD: darah merah + foto target (wajah skin untuk pemain, model 3D untuk mob).
+Efek lain: Auto Sprint, No Fire overlay, Damage Vignette, Camera Shake saat ledakan, Hit particles.
 Bedwars (Bed*/Event Timer) membaca chat/scoreboard gaya Hypixel secara heuristik.
 
 ## Tidak ada di 1.8.9

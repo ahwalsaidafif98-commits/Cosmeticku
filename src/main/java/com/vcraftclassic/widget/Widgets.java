@@ -3,7 +3,9 @@ package com.vcraftclassic.widget;
 import com.vcraftclassic.Trackers;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.entity.EntityPlayerSP;
+import net.minecraft.client.entity.AbstractClientPlayer;
 import net.minecraft.client.gui.Gui;
+import net.minecraft.client.gui.inventory.GuiInventory;
 import net.minecraft.client.multiplayer.PlayerControllerMP;
 import net.minecraft.client.network.NetworkPlayerInfo;
 import net.minecraft.client.renderer.GlStateManager;
@@ -183,8 +185,8 @@ public final class Widgets {
         }
 
         private void key(int x, int y, int w, int h, String label, boolean pressed, String sub) {
-            int bg = pressed ? 0xAAFFFFFF : cfg.bgColor;
-            if (cfg.background || pressed) Gui.drawRect(x, y, x + w, y + h, bg);
+            if (pressed) com.vcraftclassic.Theme.solid(x, y, x + w, y + h, 0xAAFFFFFF);
+            else panel(x, y, x + w, y + h);
             int col = pressed ? 0xFF000000 : cfg.textColor;
             int fw = mc.fontRendererObj.getStringWidth(label);
             int ty = sub == null ? y + (h - 8) / 2 : y + 2;
@@ -250,7 +252,7 @@ public final class Widgets {
             for (ItemStack s : p) {
                 if (s == null) continue;
                 int w = 60;
-                if (cfg.background) Gui.drawRect(0, y - 1, w, y + 17, cfg.bgColor);
+                panel(0, y - 1, w, y + 17);
                 drawItem(s, 1, y);
                 if (s.isItemStackDamageable()) {
                     int left = s.getMaxDamage() - s.getItemDamage();
@@ -297,7 +299,7 @@ public final class Widgets {
                 if (n++ >= 8) break;
                 Potion pot = Potion.potionTypes[e.getPotionID()];
                 if (pot == null) continue;
-                if (cfg.background) Gui.drawRect(0, y, 100, y + 19, cfg.bgColor);
+                panel(0, y, 100, y + 19);
                 if (pot.hasStatusIcon()) {
                     mc.getTextureManager().bindTexture(INV);
                     GlStateManager.color(1f, 1f, 1f, 1f);
@@ -341,7 +343,7 @@ public final class Widgets {
         public void draw(boolean editor) {
             int y = 1;
             for (Item it : items) {
-                if (cfg.background) Gui.drawRect(0, y - 1, 50, y + 17, cfg.bgColor);
+                panel(0, y - 1, 50, y + 17);
                 drawItem(new ItemStack(it), 1, y);
                 mc.fontRendererObj.drawStringWithShadow(String.valueOf(count(it)), 21, y + 5, cfg.textColor);
                 y += 18;
@@ -368,35 +370,63 @@ public final class Widgets {
         }
 
         public int width() {
-            return 110;
+            return 150;
         }
 
         public int height() {
-            return 30;
+            return 44;
+        }
+
+        /** Foto target: wajah (skin) untuk pemain, model 3D asli untuk mob. */
+        private void portrait(EntityLivingBase e) {
+            Gui.drawRect(4, 4, 40, 40, 0x90000000);
+            if (e instanceof AbstractClientPlayer) {
+                mc.getTextureManager().bindTexture(((AbstractClientPlayer) e).getLocationSkin());
+                GlStateManager.color(1f, 1f, 1f, 1f);
+                Gui.drawScaledCustomSizeModalRect(4, 4, 8, 8, 8, 8, 36, 36, 64, 64);
+                Gui.drawScaledCustomSizeModalRect(4, 4, 40, 8, 8, 8, 36, 36, 64, 64);
+            } else {
+                float h = Math.max(e.height, 0.3f), w = Math.max(e.width, 0.3f);
+                int sc = (int) Math.max(3f, Math.min(40f, Math.min(32f / h, 34f / w)));
+                GlStateManager.clear(256);
+                GuiInventory.drawEntityOnScreen(22, 38, sc, -15f, 0f, e);
+                GlStateManager.disableLighting();
+                GlStateManager.disableDepth();
+                resetGl();
+            }
         }
 
         public void draw(boolean editor) {
             EntityLivingBase t = target();
+            EntityLivingBase shown = t;
             String name;
             float hp, max;
             if (t == null) {
                 if (!editor) return;
-                name = "Steve";
+                shown = mc.thePlayer;
+                name = shown != null ? shown.getName() : "Steve";
                 hp = 15f;
                 max = 20f;
             } else {
                 name = t.getName();
-                hp = t.getHealth();
+                hp = Math.max(0f, t.getHealth());
                 max = Math.max(1f, t.getMaxHealth());
             }
-            background(110, 30);
-            mc.fontRendererObj.drawStringWithShadow(name, 4, 4, cfg.textColor);
+            panel(0, 0, 150, 44);
+            if (shown != null) portrait(shown);
+
+            mc.fontRendererObj.drawStringWithShadow(name, 46, 7, cfg.textColor);
+
             float frac = Math.max(0f, Math.min(1f, hp / max));
-            int col = frac > 0.6f ? 0xFF55FF55 : frac > 0.3f ? 0xFFFFFF55 : 0xFFFF5555;
-            Gui.drawRect(4, 17, 106, 23, 0xFF333333);
-            Gui.drawRect(4, 17, 4 + (int) (102 * frac), 23, col);
-            String s = String.format("%.1f", hp);
-            mc.fontRendererObj.drawStringWithShadow(s, 106 - mc.fontRendererObj.getStringWidth(s), 4, col);
+            int fill = 46 + (int) (98 * frac);
+            Gui.drawRect(45, 19, 145, 29, 0xFF000000);           // bingkai
+            Gui.drawRect(46, 20, 144, 28, 0xFF3A0808);           // latar gelap kemerahan
+            if (fill > 46) {
+                Gui.drawRect(46, 20, fill, 28, 0xFFD01818);      // darah merah
+                Gui.drawRect(46, 20, fill, 22, 0xFFFF5555);      // kilau atas
+            }
+            String txt = String.format("%.1f / %.0f", hp, max);
+            mc.fontRendererObj.drawStringWithShadow(txt, 46, 32, 0xFFFF7070);
         }
     }
 
@@ -429,7 +459,7 @@ public final class Widgets {
             for (Trackers.Pickup p : list) {
                 long age = now - p.time;
                 int alpha = age > 2500 ? Math.max(5, (int) (255 - (age - 2500) * 255 / 500)) : 255;
-                if (cfg.background) Gui.drawRect(0, y, 120, y + 17, cfg.bgColor);
+                panel(0, y, 120, y + 17);
                 drawItem(p.stack, 1, y);
                 mc.fontRendererObj.drawStringWithShadow("+" + p.amount + " " + p.name, 21, y + 5,
                         (alpha << 24) | (cfg.textColor & 0xFFFFFF));

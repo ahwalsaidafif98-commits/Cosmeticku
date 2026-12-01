@@ -24,7 +24,11 @@ public abstract class Widget {
     /** @param editor true saat di editor layout (tampilkan contoh walau data kosong) */
     public abstract void draw(boolean editor);
 
+    protected void panel(int x1, int y1, int x2, int y2) {
+        if (cfg.background) com.vcraftclassic.Theme.panel(x1, y1, x2, y2, cfg.bgColor);
+    }
+
     protected void background(int w, int h) {
-        if (cfg.background) Gui.drawRect(0, 0, w, h, cfg.bgColor);
+        if (cfg.background) panel(0, 0, w, h);
     }
 }

@@ -26,6 +26,8 @@ public class Config {
         public boolean damageVignette = true;
         public boolean cameraShake = true;
         public boolean hitParticles = true;
+        public int hitStyle = 0;   // 0 Anime, 1 Pixel, 2 Cartoon
+        public int theme = 0;      // 0 Default, 1 Liquid Glass
         public Map<String, WidgetCfg> widgets = new LinkedHashMap<String, WidgetCfg>();
     }
 

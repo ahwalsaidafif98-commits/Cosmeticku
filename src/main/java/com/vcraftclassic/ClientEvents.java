@@ -6,12 +6,12 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.client.entity.EntityPlayerSP;
 import net.minecraft.client.gui.ScaledResolution;
 import net.minecraft.util.EnumChatFormatting;
-import net.minecraft.util.EnumParticleTypes;
 import net.minecraftforge.client.event.ClientChatReceivedEvent;
 import net.minecraftforge.client.event.EntityViewRenderEvent;
 import net.minecraftforge.client.event.MouseEvent;
 import net.minecraftforge.client.event.RenderBlockOverlayEvent;
 import net.minecraftforge.client.event.RenderGameOverlayEvent;
+import net.minecraftforge.client.event.RenderWorldLastEvent;
 import net.minecraftforge.client.event.sound.PlaySoundEvent;
 import net.minecraftforge.event.entity.player.AttackEntityEvent;
 import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
@@ -55,9 +55,7 @@ public class ClientEvents {
     public void onAttack(AttackEntityEvent e) {
         if (e.entityPlayer != mc.thePlayer || !e.entityPlayer.worldObj.isRemote) return;
         Trackers.onAttack(e.target);
-        if (Config.d.hitParticles && e.target != null && e.target.isEntityAlive()) {
-            mc.effectRenderer.emitParticleAtEntity(e.target, EnumParticleTypes.CRIT);
-        }
+        if (e.target != null && e.target.isEntityAlive()) HitFx.spawn(e.target);
     }
 
     @SubscribeEvent
@@ -88,6 +86,11 @@ public class ClientEvents {
             g.gradient(0, h - bh, w, h, clear, edge);
         }
         WidgetManager.render(false);
+    }
+
+    @SubscribeEvent
+    public void onWorldLast(RenderWorldLastEvent e) {
+        HitFx.render(e.partialTicks);
     }
 
     @SubscribeEvent
