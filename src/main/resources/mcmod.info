@@ -4,6 +4,7 @@
     "name": "Soundify",
     "description": "Soundify sounds for Forge 1.8.9: combat, items, GUI, movement, effects and BedWars.",
     "version": "${version}",
+    "logoFile": "icon.png",
     "mcversion": "${mcversion}",
     "authorList": ["gduck (original mod)"],
     "credits": "Sounds and design by gduck, used with permission."
